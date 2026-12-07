@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+
+  <title>Unlocked Gallery | Photos &amp; Videos</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600&family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Version number forces browsers to load the newest files -->
+  <link rel="stylesheet" href="./styles.css?v=32">
+
+  <script src="./gallery.js?v=33" defer></script>
+<style>
+:root{--bg:#101014;--panel:#19191f;--accent:#e8dce3;--glow:#ffffff15;--border:#ffffff22}
+body{background:var(--bg)}
+.site-nav{position:relative;background:var(--bg);flex-wrap:wrap;gap:12px}
+.site-nav nav{gap:20px}
+.section-head h2{font-size:clamp(26px,5vw,48px)}
+.portfolio-section{scroll-margin-top:20px}
+@media(max-width:760px){.site-nav nav a:first-child{display:inline}.section-head{flex-wrap:wrap}}
+</style>
+</head>
+
+<body>
+
+  <header class="site-nav">
+    <a class="brand" href="#top">
+      PRIVATE<span>.</span>
+    </a>
+
+    <nav>
+      <a href="#recent">Recently Added</a>
+      <a href="#photos">Photos</a>
+      <a href="#videos">Video</a>
+    </nav>
+  </header>
+
+
+  <main id="top">
+
+    <section
+      id="recent"
+      class="portfolio-section recent-section"
+    >
+
+      <div class="section-head">
+
+        <div>
+
+          <p class="eyebrow">
+            FRESH CONTENT
+          </p>
+
+          <h2>
+            RECENTLY <span>ADDED</span>
+          </h2>
+
+        </div>
+
+        <div
+          id="recentCount"
+          class="count"
+        ></div>
+
+      </div>
+
+      <div
+        id="recentGrid"
+        class="feature-grid"
+      ></div>
+
+    </section>
+
+
+    <!-- ==============================
+         PHOTOS
+         ============================== -->
+
+    <section
+      id="photos"
+      class="portfolio-section"
+    >
+
+      <div class="section-head">
+
+        <div>
+
+          <p class="eyebrow">
+            SELECTED WORK
+          </p>
+
+          <h2>
+            PHOTO <span>GALLERY</span>
+          </h2>
+
+        </div>
+
+        <div
+          id="photoCount"
+          class="count"
+        ></div>
+
+      </div>
+
+      <div
+        id="photoGrid"
+        class="photo-grid"
+      ></div>
+
+    </section>
+
+
+    <!-- ==============================
+         VIDEOS
+         ============================== -->
+
+    <section
+      id="videos"
+      class="portfolio-section"
+    >
+
+      <div class="section-head">
+
+        <div>
+
+          <p class="eyebrow">
+            IN MOTION
+          </p>
+
+          <h2>
+            FEATURED <span>VIDEO</span>
+          </h2>
+
+        </div>
+
+        <div
+          id="videoCount"
+          class="count"
+        ></div>
+
+      </div>
+
+      <div
+        id="videoGrid"
+        class="video-grid"
+      ></div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ==============================
+       FOOTER
+       ============================== -->
+
+  <footer>
+
+    <span>
+      PRIVATE GALLERY
+    </span>
+
+    <span>
+      PHOTO • VIDEO
+    </span>
+
+  </footer>
+
+
+  <!-- ==============================
+       PHOTO / VIDEO MODAL
+       ============================== -->
+
+  <div
+    id="modal"
+    class="modal"
+    aria-hidden="true"
+  >
+
+    <div class="modal-inner">
+
+      <div class="modal-bar">
+
+        <div
+          id="modalTitle"
+          class="modal-title"
+        >
+          Preview
+        </div>
+
+        <button
+          id="closeBtn"
+          class="close"
+          type="button"
+        >
+          CLOSE ×
+        </button>
+
+      </div>
+
+      <div
+        id="modalContent"
+        class="modal-content"
+      ></div>
+
+    </div>
+
+  </div>
+
+
+  <noscript>
+
+    <div class="js-warning">
+      This gallery requires JavaScript to display the media.
+    </div>
+
+  </noscript>
+
+</body>
+</html>
