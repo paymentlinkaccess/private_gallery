@@ -1,87 +1,66 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#100509">
-<title>Christmas Specials | Private Gallery</title>
-<meta name="description" content="Christmas gallery special, send a gift, and custom content requests.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#12070b">
+<title>Christmas Special | Private Gallery</title>
+<meta name="description" content="Limited-time $20 private gallery offer. 68 photos and 17 videos.">
 <style>
-:root{color-scheme:dark;--bg:#100509;--panel:#210a11;--red:#a9152c;--red2:#d52d43;--cream:#f8e9e6;--muted:#d7bfc2;--gold:#d9b77b}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:28px 16px 42px;background:radial-gradient(ellipse at 50% 0,#641323 0,transparent 48%),linear-gradient(160deg,#100509,#18070d 60%,#090407);color:var(--cream);font-family:Inter,Arial,sans-serif}
-main{width:min(100%,560px);margin:auto;position:relative;z-index:1;isolation:isolate}
-.top{text-align:center;padding:22px 12px 26px}.eyebrow{font-size:10px;letter-spacing:.3em;color:#e6c6c8;text-transform:uppercase}.holly{font-size:26px;margin:15px 0 4px}h1{font:500 clamp(38px,10vw,58px)/1.05 Georgia,serif;margin:8px 0;color:#fff0ed}h1 span{display:block;color:#e9b7bc;font-style:italic}.sub{color:var(--muted);font-size:13px;line-height:1.8;margin:14px auto 0;max-width:390px}
-.offer{background:linear-gradient(145deg,#210a11,#16070d);border:1px solid #b65b6b88;border-radius:18px;padding:23px 20px;margin:16px 0;box-shadow:0 15px 45px #0007;position:relative;overflow:hidden}
-.gallery-offer{padding:0;isolation:isolate}
-.hero-photo{display:block;width:100%;max-height:540px;object-fit:cover;object-position:center 25%;border-radius:15px 15px 0 0}
-.gallery-copy{padding:22px 20px 24px;background:linear-gradient(180deg,#260b14,#17070d)}
-.preview-title{font:italic 18px Georgia,serif;color:#f0c9ce;text-align:center;margin:18px 0 10px}
-.preview-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:12px 0 17px}
-.preview-grid span{height:55px;border-radius:5px;filter:blur(5px);background:linear-gradient(135deg,#a96e65,#d5aaa0 48%,#3c1822);border:1px solid #b65b6b88}
-.preview-grid span:nth-child(2n){background:linear-gradient(135deg,#38212a,#c18b7e,#d9b7a0)}
-.preview-grid span:nth-child(3n){background:linear-gradient(135deg,#b78b72,#4d2733,#d2a39c)}
-.gallery-copy .pill{margin-bottom:12px}
-.offer h2{font:500 25px Georgia,serif;margin:0 0 10px}.price{font:600 42px Georgia,serif;color:#fff;margin:8px 0}.pill{display:inline-block;border:1px solid #d9b77b;color:#f0d9a8;border-radius:99px;padding:5px 10px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}.desc{font-size:13px;color:var(--muted);line-height:1.75;margin:10px 0 17px}
-.media-count{display:flex;align-items:center;justify-content:center;gap:25px;margin:18px 0 10px;padding:14px 10px;border:1px solid #b65b6b77;border-radius:12px;background:#10050999}
-.media-count div{display:flex;flex-direction:column;align-items:center;gap:3px}
-.media-count strong{font:600 30px Georgia,serif;color:#f7d9d9}
-.media-count span{font-size:9px;letter-spacing:.2em;color:#d7bfc2}
-.media-count i{height:34px;width:1px;background:#b65b6b88}
-a.button,button.button{display:flex;width:100%;min-height:54px;align-items:center;justify-content:center;text-align:center;border:1px solid #f0c4c8;border-radius:9px;background:linear-gradient(110deg,#b31b32,#e23b50);color:white;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:14px 16px;cursor:pointer}
-.gift a.button{background:transparent;border-color:#d9b77b;color:#f0d9a8}.custom{border-color:#9a5b68}.custom .button{background:linear-gradient(110deg,#6d1528,#9f263b)}
-label{display:block;font-size:12px;color:#f0d9dc;margin:13px 0 7px}textarea,input{width:100%;background:#10070b;border:1px solid #78404b;border-radius:8px;color:#fff;padding:12px;font:14px Arial,sans-serif}textarea{min-height:96px;resize:vertical}input{min-height:45px}.fine{font-size:11px;line-height:1.7;color:#c8adb2;margin:13px 0 0}.notice{border-top:1px solid #8e4653;margin-top:24px;padding-top:20px;text-align:center;color:#e6c6c8;font:italic 17px Georgia,serif;line-height:1.7}.footer{text-align:center;color:#a98e94;font-size:10px;letter-spacing:.18em;margin-top:25px}
-:focus-visible{outline:2px solid #fff;outline-offset:4px}
-@media(min-width:600px){body{padding-top:44px}.top{padding-bottom:34px}.offer{padding:28px}}
+:root{--ink:#16080d;--wine:#390d19;--red:#b51e39;--rose:#f1c5cb;--gold:#e6c58b;--cream:#fff5f1;--muted:#e2cbd0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#772238 0,transparent 48%),linear-gradient(180deg,#18080e,#0c0508 100%);color:var(--cream);font-family:Arial,Helvetica,sans-serif}
+main{width:min(100% - 28px,620px);margin:auto;padding:20px 0 42px}
+.top{text-align:center;padding:12px 8px 22px}.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+h1{font:500 clamp(39px,10vw,62px)/.98 Georgia,serif;margin:12px 0 10px}h1 em{display:block;color:var(--rose);font-weight:400}.intro{max-width:430px;margin:0 auto;color:var(--muted);font-size:14px;line-height:1.65}
+.hero{width:100%;max-height:590px;object-fit:cover;object-position:center 30%;display:block;border-radius:18px;border:1px solid #d9a0a966;box-shadow:0 20px 55px #0008}
+.hero-wrap{position:relative;margin:16px 0 20px}.hero-tag{position:absolute;left:12px;bottom:12px;background:#17070dcc;border:1px solid #e6c58b88;border-radius:99px;padding:8px 12px;color:#ffe7c0;font-size:10px;letter-spacing:.16em;text-transform:uppercase;backdrop-filter:blur(8px)}
+.card{position:relative;overflow:hidden;border:1px solid #b85a6d88;border-radius:18px;padding:22px 18px;margin:16px 0;background:linear-gradient(145deg,#35101ceF,#1b0911f2);box-shadow:0 16px 42px #0006}
+.gallery{isolation:isolate}.gallery:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(135deg,#8d3b50,#28121c 48%,#b27879);opacity:.55}
+.preview-grid{position:absolute;inset:0;z-index:-1;display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:8px;opacity:.72;filter:blur(9px);transform:scale(1.04)}
+.preview-grid span{border-radius:8px;background:linear-gradient(135deg,#d8b0a0,#61404a 48%,#d28a88);border:1px solid #f0c6cb66}
+.preview-grid span:nth-child(2n){background:linear-gradient(135deg,#b18b76,#30202a 50%,#c08b80)}
+.preview-grid span:nth-child(3n){background:linear-gradient(135deg,#d8c2b2,#784657 55%,#36202a)}
+.gallery:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#16070dbb,#16070df0)}
+.card>*:not(.preview-grid){position:relative}
+.ribbon{display:inline-block;border:1px solid var(--gold);border-radius:99px;padding:6px 10px;color:#ffe4b5;font-size:10px;letter-spacing:.15em;text-transform:uppercase}
+h2{font:500 27px Georgia,serif;margin:12px 0 6px}.price-line{display:flex;align-items:baseline;gap:10px;margin:6px 0}.price{font:600 54px Georgia,serif;color:white}.was{color:#d6bfc4;text-decoration:line-through;font-size:17px}.save{color:#ffe1a9;font-size:11px;font-weight:bold;letter-spacing:.1em}
+.counts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.count{background:#16080dc9;border:1px solid #f0c5ca66;border-radius:12px;text-align:center;padding:12px 8px}.count strong{display:block;font:36px Georgia,serif;color:#ffe4e5}.count span{font-size:9px;letter-spacing:.2em;color:#e8cbd0}
+.copy{color:var(--muted);font-size:13px;line-height:1.7;margin:12px 0 18px}
+.btn{display:flex;width:100%;min-height:54px;align-items:center;justify-content:center;padding:14px 16px;border-radius:10px;text-align:center;text-decoration:none;border:1px solid #ffd9dc;background:linear-gradient(110deg,#a91532,#e03b56);color:white;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.btn.gold{background:linear-gradient(110deg,#7c542c,#b88a4a);border-color:#f1d8a8;color:#fff9ed}.btn.outline{background:#190910;border-color:#d6a9ad;color:#ffe2e5}
+.small{font-size:11px;color:#d4b9bf;line-height:1.65;margin:12px 0 0}
+.custom{background:linear-gradient(145deg,#280c17,#16080e)}label{display:block;margin:13px 0 7px;font-size:12px;color:#f2dce0}textarea,input{width:100%;border:1px solid #86505d;border-radius:9px;background:#10070b;color:white;padding:13px;font:14px Arial}textarea{min-height:100px;resize:vertical}input{min-height:46px}
+.notice{text-align:center;padding:20px 8px 4px;color:#f1cbd0;font:italic 19px/1.6 Georgia,serif}.notice strong{color:#ffe4ad}.footer{text-align:center;color:#a98b93;font-size:9px;letter-spacing:.2em;margin-top:20px}
+@media(min-width:560px){main{padding-top:34px}.card{padding:26px}.hero{max-height:660px}}
 </style>
 </head>
-<body>
-<main>
-<header class="top">
-<div class="eyebrow">A little holiday treat</div>
-<div class="holly" aria-hidden="true">🎄 ✨ 🎄</div>
-<h1>Christmas <span>Specials</span></h1>
-<p class="sub">A little holiday treat for you. Unlock the current collection before it makes way for an all-new 2027 gallery.</p>
-</header>
-
-<section class="offer">
-<div class="pill">Christmas special · 43% off</div>
-<h2>🎁 Full Private Gallery</h2>
-<div class="price">$20</div>
-<div class="media-count"><div><strong>68</strong><span>PHOTOS</span></div><i></i><div><strong>17</strong><span>VIDEOS</span></div></div><p class="desc">Get exclusive access to <strong>68 photos and 17 videos</strong> in the current collection. One-time payment. This is the last chance to access this gallery before the new year — the 2027 gallery will feature all-new photos and videos.</p>
-<a class="button" href="https://buy.stripe.com/aFa8wP1u5dcA5hA2pI7kc0u" target="_blank" rel="noopener">Unlock the Gallery · $20</a>
+<body><main>
+<header class="top"><div class="eyebrow">A little holiday treat · Limited time</div><h1>Christmas <em>Special</em></h1><p class="intro">Your chance to get the current private gallery before the new year. Tap your offer below to get started.</p></header>
+<div class="hero-wrap"><img class="hero" src="photo/christmas-specials.webp" alt="Christmas outfit portrait"><div class="hero-tag">Christmas edition</div></div>
+<section class="card gallery">
+<div class="preview-grid" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="ribbon">Christmas offer · 43% off</div><h2>🎁 Full Private Gallery</h2>
+<div class="price-line"><span class="price">$20</span><span class="was">$35</span></div><div class="save">SAVE $15 · ONE-TIME PAYMENT</div>
+<div class="counts"><div class="count"><strong>68</strong><span>PHOTOS</span></div><div class="count"><strong>17</strong><span>VIDEOS</span></div></div>
+<p class="copy">Get exclusive access to all <strong>68 photos and 17 videos</strong> in the current gallery. This is the last chance to get this collection before the 2027 gallery launches with all-new photos and videos.</p>
+<a class="btn" href="https://buy.stripe.com/aFa8wP1u5dcA5hA2pI7kc0u" target="_blank" rel="noopener">Unlock the Gallery · $20</a>
+<p class="small">Secure checkout · One-time payment · Access is provided after payment is confirmed.</p>
 </section>
-
-<section class="offer gift">
-<h2>🎀 Send a Gift</h2>
-<p class="desc">Want to send a little holiday surprise? Your gift is always appreciated.</p>
-<a class="button" href="https://buy.stripe.com/5kQ8wP1u58Wk6lE6FY7kc0r" target="_blank" rel="noopener">Send a Gift</a>
+<section class="card">
+<div class="ribbon">A holiday surprise</div><h2>🎀 Send a Gift</h2><p class="copy">Want to surprise someone with gallery access? Send me a message and I’ll help arrange the gift.</p>
+<button class="btn gold" id="giftRequest" type="button">Copy Gift Inquiry</button><p class="small" id="giftStatus" role="status">Copy a ready-to-send message to ask about gifting gallery access.</p>
 </section>
-
-<section class="offer custom">
-<h2>💋 Custom Content</h2>
-<p class="desc"><strong>Same-day requests may be available.</strong> Tell me what YOU want to see — your request, your way. Custom content is discussed and agreed on individually, including pricing, before payment.</p>
-<label for="request">What would you like to request?</label>
-<textarea id="request" maxlength="1200" placeholder="Describe what you have in mind..."></textarea>
-<label for="contact">Your name or username (optional)</label>
-<input id="contact" maxlength="80" placeholder="How can I identify you?">
-<button class="button" id="copyRequest" type="button">Copy My Custom Request</button>
-<p class="fine" id="status" role="status">After copying, send your request to me in the same place you found this page. We’ll discuss details and price first. Custom content access is granted ONLY after payment has been received and verified. Same-day timing depends on the request and availability.</p>
+<section class="card custom">
+<div class="ribbon">Made to your request</div><h2>💋 Custom Content</h2><p class="copy"><strong>Same-day requests may be available.</strong> Tell me what YOU want to see. Your request is discussed with you first, and pricing is determined after we agree on the details.</p>
+<label for="request">What would you like to request?</label><textarea id="request" maxlength="1200" placeholder="Tell me what you have in mind…"></textarea>
+<label for="contact">Name or username (optional)</label><input id="contact" maxlength="80" placeholder="How can I identify you?">
+<button class="btn outline" id="copyRequest" type="button">Copy My Custom Request</button>
+<p class="small" id="status" role="status">Custom content access is granted ONLY after payment has been received and verified. Same-day timing depends on the request and availability.</p>
 </section>
-
-<div class="notice">✨ Your request. Your way. See what <strong>YOU</strong> want to see. ✨<br>2027 brings an entirely new gallery!</div>
+<div class="notice">✨ See what <strong>YOU</strong> want to see. ✨<br>2027 brings an entirely new gallery.</div>
 <div class="footer">PRIVATE GALLERY · CHRISTMAS EDITION</div>
 </main>
 <script>
-const request=document.getElementById('request');
-const contact=document.getElementById('contact');
-const status=document.getElementById('status');
-document.getElementById('copyRequest').addEventListener('click',async()=>{
- const details=request.value.trim();
- if(!details){status.textContent='Please describe what you would like to request first.';request.focus();return;}
- const message='CUSTOM CONTENT REQUEST\n'+(contact.value.trim()?'Name/username: '+contact.value.trim()+'\n':'')+'Request: '+details+'\n\nPlease let me know availability, pricing, and the next steps.';
- try{await navigator.clipboard.writeText(message);status.textContent='Your request has been copied! Paste it into a message to me so we can discuss the details and price.';}
- catch(e){status.textContent='Please select and copy your request, then paste it into a message to me.';}
-});
-</script>
-</body>
-</html>
+async function copyText(text,status,success){try{await navigator.clipboard.writeText(text);status.textContent=success;}catch(e){status.textContent='Copy was unavailable. Please select and copy the message manually.';}}
+document.getElementById('giftRequest').addEventListener('click',()=>copyText('Hi! I’d like to send someone a gift of Private Gallery access. Can you tell me how to arrange it?',document.getElementById('giftStatus'),'Gift inquiry copied! Paste it into a message to me.'));
+document.getElementById('copyRequest').addEventListener('click',()=>{const details=document.getElementById('request').value.trim();const status=document.getElementById('status');if(!details){status.textContent='Please describe your request first.';document.getElementById('request').focus();return;}const name=document.getElementById('contact').value.trim();copyText('CUSTOM CONTENT REQUEST\n'+(name?'Name/username: '+name+'\n':'')+'Request: '+details+'\n\nPlease let me know availability and pricing.',status,'Your custom request has been copied. Paste it into a message so we can discuss details and price.');});
+</script></body></html>
