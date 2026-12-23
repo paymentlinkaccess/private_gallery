@@ -10,40 +10,17 @@
 :root{color-scheme:dark;--bg:#100509;--panel:#210a11;--red:#a9152c;--red2:#d52d43;--cream:#f8e9e6;--muted:#d7bfc2;--gold:#d9b77b}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:28px 16px 42px;background:radial-gradient(ellipse at 50% 0,#641323 0,transparent 48%),linear-gradient(160deg,#100509,#18070d 60%,#090407);color:var(--cream);font-family:Inter,Arial,sans-serif}
 main{width:min(100%,560px);margin:auto;position:relative;z-index:1;isolation:isolate}
-body:before{content:"";position:fixed;inset:-35px;z-index:0;opacity:.85;pointer-events:none;background:
-radial-gradient(ellipse at 14% 12%,#bd8065 0 7%,transparent 22%),
-radial-gradient(ellipse at 39% 17%,#b4a5a0 0 7%,transparent 22%),
-radial-gradient(ellipse at 68% 12%,#9b5a42 0 8%,transparent 22%),
-radial-gradient(ellipse at 90% 24%,#a75e59 0 7%,transparent 22%),
-radial-gradient(ellipse at 17% 48%,#8e765f 0 8%,transparent 22%),
-radial-gradient(ellipse at 52% 51%,#7b5148 0 8%,transparent 22%),
-radial-gradient(ellipse at 82% 55%,#c28b81 0 8%,transparent 22%),
-radial-gradient(ellipse at 22% 82%,#a66b67 0 8%,transparent 22%),
-radial-gradient(ellipse at 70% 88%,#72516f 0 8%,transparent 22%);
-filter:blur(30px);transform:scale(1.08)}
 .top{text-align:center;padding:22px 12px 26px}.eyebrow{font-size:10px;letter-spacing:.3em;color:#e6c6c8;text-transform:uppercase}.holly{font-size:26px;margin:15px 0 4px}h1{font:500 clamp(38px,10vw,58px)/1.05 Georgia,serif;margin:8px 0;color:#fff0ed}h1 span{display:block;color:#e9b7bc;font-style:italic}.sub{color:var(--muted);font-size:13px;line-height:1.8;margin:14px auto 0;max-width:390px}
-.offer{background:linear-gradient(145deg,#210a11ed,#16070ded);border:1px solid #b65b6b88;border-radius:16px;padding:24px 22px;margin:14px 0;box-shadow:0 15px 45px #0005;position:relative;overflow:hidden}
-.gallery-offer{isolation:isolate}
-.gallery-preview{position:absolute;inset:0;z-index:-1;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(4,1fr);gap:6px;padding:8px;opacity:.9;filter:blur(7px);transform:scale(1.025)}
-.gallery-preview span{display:block;border:1px solid #c65b70;border-radius:2px;min-height:0}
-.gallery-preview span:nth-child(1){background:linear-gradient(145deg,#9e705a,#d2a58b)}
-.gallery-preview span:nth-child(2){background:linear-gradient(145deg,#d6c4b8,#69727b)}
-.gallery-preview span:nth-child(3){background:linear-gradient(145deg,#b77d5e,#3b2926)}
-.gallery-preview span:nth-child(4){background:linear-gradient(145deg,#bf8277,#302326)}
-.gallery-preview span:nth-child(5){background:linear-gradient(145deg,#9b9c7b,#4a342e)}
-.gallery-preview span:nth-child(6){background:linear-gradient(145deg,#b77b3f,#dfb99a)}
-.gallery-preview span:nth-child(7){background:linear-gradient(145deg,#32201d,#8b6657)}
-.gallery-preview span:nth-child(8){background:linear-gradient(145deg,#1c2022,#9c6650)}
-.gallery-preview span:nth-child(9){background:linear-gradient(145deg,#d39b91,#5b292d)}
-.gallery-preview span:nth-child(10){background:linear-gradient(145deg,#b8bfc0,#554b50)}
-.gallery-preview span:nth-child(11){background:linear-gradient(145deg,#58392d,#d5a17d)}
-.gallery-preview span:nth-child(12){background:linear-gradient(145deg,#d9c2a9,#384a45)}
-.gallery-preview span:nth-child(13){background:linear-gradient(145deg,#292022,#8e5a52)}
-.gallery-preview span:nth-child(14){background:linear-gradient(145deg,#d89a82,#6a3a32)}
-.gallery-preview span:nth-child(15){background:linear-gradient(145deg,#67476d,#bd8a91)}
-.gallery-preview span:nth-child(16){background:linear-gradient(145deg,#d78b9b,#9c4c5a)}
-.gallery-offer:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,5,10,.66),rgba(18,5,10,.82))}
-.gallery-offer>*:not(.gallery-preview){position:relative}
+.offer{background:linear-gradient(145deg,#210a11,#16070d);border:1px solid #b65b6b88;border-radius:18px;padding:23px 20px;margin:16px 0;box-shadow:0 15px 45px #0007;position:relative;overflow:hidden}
+.gallery-offer{padding:0;isolation:isolate}
+.hero-photo{display:block;width:100%;max-height:540px;object-fit:cover;object-position:center 25%;border-radius:15px 15px 0 0}
+.gallery-copy{padding:22px 20px 24px;background:linear-gradient(180deg,#260b14,#17070d)}
+.preview-title{font:italic 18px Georgia,serif;color:#f0c9ce;text-align:center;margin:18px 0 10px}
+.preview-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:12px 0 17px}
+.preview-grid span{height:55px;border-radius:5px;filter:blur(5px);background:linear-gradient(135deg,#a96e65,#d5aaa0 48%,#3c1822);border:1px solid #b65b6b88}
+.preview-grid span:nth-child(2n){background:linear-gradient(135deg,#38212a,#c18b7e,#d9b7a0)}
+.preview-grid span:nth-child(3n){background:linear-gradient(135deg,#b78b72,#4d2733,#d2a39c)}
+.gallery-copy .pill{margin-bottom:12px}
 .offer h2{font:500 25px Georgia,serif;margin:0 0 10px}.price{font:600 42px Georgia,serif;color:#fff;margin:8px 0}.pill{display:inline-block;border:1px solid #d9b77b;color:#f0d9a8;border-radius:99px;padding:5px 10px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}.desc{font-size:13px;color:var(--muted);line-height:1.75;margin:10px 0 17px}
 .media-count{display:flex;align-items:center;justify-content:center;gap:25px;margin:18px 0 10px;padding:14px 10px;border:1px solid #b65b6b77;border-radius:12px;background:#10050999}
 .media-count div{display:flex;flex-direction:column;align-items:center;gap:3px}
@@ -63,14 +40,14 @@ label{display:block;font-size:12px;color:#f0d9dc;margin:13px 0 7px}textarea,inpu
 <div class="eyebrow">A little holiday treat</div>
 <div class="holly" aria-hidden="true">🎄 ✨ 🎄</div>
 <h1>Christmas <span>Specials</span></h1>
-<p class="sub">Your holiday access starts here. Choose an offer below and tap to continue.</p>
+<p class="sub">A little holiday treat for you. Unlock the current collection before it makes way for an all-new 2027 gallery.</p>
 </header>
 
 <section class="offer">
 <div class="pill">Christmas special · 43% off</div>
 <h2>🎁 Full Private Gallery</h2>
 <div class="price">$20</div>
-<div class="media-count"><div><strong>68</strong><span>PHOTOS</span></div><i></i><div><strong>17</strong><span>VIDEOS</span></div></div><p class="desc">Get exclusive access to <strong>68 photos and 17 videos</strong> in the current full gallery. One-time payment. This is your last chance to get this collection before the new year — the 2027 gallery will feature all-new photos and videos.</p>
+<div class="media-count"><div><strong>68</strong><span>PHOTOS</span></div><i></i><div><strong>17</strong><span>VIDEOS</span></div></div><p class="desc">Get exclusive access to <strong>68 photos and 17 videos</strong> in the current collection. One-time payment. This is the last chance to access this gallery before the new year — the 2027 gallery will feature all-new photos and videos.</p>
 <a class="button" href="https://buy.stripe.com/aFa8wP1u5dcA5hA2pI7kc0u" target="_blank" rel="noopener">Unlock the Gallery · $20</a>
 </section>
 
@@ -91,7 +68,7 @@ label{display:block;font-size:12px;color:#f0d9dc;margin:13px 0 7px}textarea,inpu
 <p class="fine" id="status" role="status">After copying, send your request to me in the same place you found this page. We’ll discuss details and price first. Custom content access is granted ONLY after payment has been received and verified. Same-day timing depends on the request and availability.</p>
 </section>
 
-<div class="notice">✨ See what <strong>YOU</strong> want to see. ✨<br>2027 brings an entirely new gallery!</div>
+<div class="notice">✨ Your request. Your way. See what <strong>YOU</strong> want to see. ✨<br>2027 brings an entirely new gallery!</div>
 <div class="footer">PRIVATE GALLERY · CHRISTMAS EDITION</div>
 </main>
 <script>
