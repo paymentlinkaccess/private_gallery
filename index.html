@@ -5,33 +5,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#040405">
 
-  <title>Private Gallery</title>
+  <title>Studio Archive — Private Gallery</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <link
-    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap"
     rel="stylesheet"
   >
 
   <!-- Version number forces browsers to load the newest files -->
-  <link rel="stylesheet" href="./styles.css?v=32">
+  <link rel="stylesheet" href="./styles.css?v=40">
   <script src="./gallery.js?v=32" defer></script>
 </head>
 
-<body>
+<body class="gate-open">
+<div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+<div class="gate-panel"><div class="monogram gate-monogram">A<span>.</span></div>
+<p class="eyebrow">A PRIVATE COLLECTION</p><h1 id="gateTitle">Private Viewing Room</h1>
+<p class="gate-copy">This private archive contains mature artistic photography intended strictly for adults 18 years of age or older.</p>
+<p class="gate-note">By entering, you confirm that you are at least 18 and wish to continue.</p>
+<button class="button button-gold gate-enter" id="enterGallery" type="button">I am 18+ — Enter Gallery</button>
+<button class="button button-ghost gate-exit" id="exitGallery" type="button">Exit</button>
+<span class="gate-foot">DISCRETION • ARTISTRY • PRIVATE VIEWING</span></div></div>
 
   <header class="site-nav">
-    <a class="brand" href="#top">
-      PRIVATE<span>.</span>
-    </a>
+    <a class="brand" href="#top"><span class="monogram">A<span>.</span></span><span class="brand-name">STUDIO ARCHIVE</span></a>
 
     <nav>
-      <a href="#recent">Recently Added</a>
-      <a href="#photos">Photos</a>
-      <a href="#videos">Video</a>
+      <a href="#recent">Collections</a><a href="#about">About</a><a href="#access">Access</a>
     </nav>
+    <a class="nav-cta" href="#access">Unlock Full Access ↗</a>
   </header>
 
 
@@ -53,19 +58,15 @@
 
       <div class="hero-copy">
 
-        <p class="eyebrow">
-          VISUAL STORYTELLER
-        </p>
+        <p class="eyebrow">A STUDY IN LIGHT, FORM & INTIMACY</p>
 
-        <h1>
-          PRIVATE <span>GALLERY</span>
-        </h1>
+        <h1>Art deserves<br><em>to be discovered.</em></h1><p class="hero-subtitle">An intimate archive of photographs, moving images, and moments worth keeping.</p>
 
         <a
           class="hero-btn"
           href="#recent"
         >
-          ENTER GALLERY <span>↘</span>
+          EXPLORE THE COLLECTIONS <span>↘</span>
         </a>
 
       </div>
@@ -81,6 +82,8 @@
          RECENTLY ADDED
          ============================== -->
 
+    <section class="intro section-wrap" id="about"><p class="eyebrow">BEHIND THE ARCHIVE</p><p class="intro-line">A private space where <em>mood becomes memory</em> and every frame tells its own story.</p></section>
+
     <section
       id="recent"
       class="portfolio-section recent-section"
@@ -94,9 +97,7 @@
             FRESH CONTENT
           </p>
 
-          <h2>
-            RECENTLY <span>ADDED</span>
-          </h2>
+          <h2>Selected <em>Collections</em></h2>
 
         </div>
 
@@ -132,9 +133,7 @@
             SELECTED WORK
           </p>
 
-          <h2>
-            PHOTO <span>GALLERY</span>
-          </h2>
+          <h2>Photographic <em>Studies</em></h2>
 
         </div>
 
@@ -170,9 +169,7 @@
             IN MOTION
           </p>
 
-          <h2>
-            FEATURED <span>VIDEO</span>
-          </h2>
+          <h2>Moving <em>Portraits</em></h2>
 
         </div>
 
@@ -190,6 +187,7 @@
 
     </section>
 
+  <section class="access-section" id="access"><div class="access-inner"><p class="eyebrow">THE ARCHIVE AWAITS</p><h2>Step beyond<br><em>the preview.</em></h2><p>For private access, explore the available collections above.</p><a class="button button-gold" href="#recent">Request Private Access ↗</a></div></section>
   </main>
 
 
@@ -197,7 +195,7 @@
        FOOTER
        ============================== -->
 
-  <footer>
+  <footer><a class="quick-exit" id="quickExit" href="https://www.google.com/">Quick Exit ↗</a>
 
     <span>
       PRIVATE GALLERY
@@ -259,5 +257,8 @@
 
   </noscript>
 
+<script>
+(()=>{const gate=document.getElementById('ageGate'),enter=document.getElementById('enterGallery'),exit=document.getElementById('exitGallery'),quick=document.getElementById('quickExit');const dismiss=()=>{gate.classList.add('dismissed');document.body.classList.remove('gate-open');sessionStorage.setItem('studioArchiveAgeConfirmed','yes')};if(sessionStorage.getItem('studioArchiveAgeConfirmed')==='yes')dismiss();enter.addEventListener('click',dismiss);const leave=()=>location.replace('https://www.google.com/');exit.addEventListener('click',leave);quick.addEventListener('click',e=>{e.preventDefault();leave()});document.addEventListener('contextmenu',e=>{if(e.target.closest('.hero,.feature-grid,.photo-grid,.video-grid,.modal-content'))e.preventDefault()});document.addEventListener('dragstart',e=>{if(e.target.closest('img,video'))e.preventDefault()});})();
+</script>
 </body>
 </html>
