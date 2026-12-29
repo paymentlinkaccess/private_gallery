@@ -4,261 +4,121 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#040405">
-
   <title>Studio Archive — Private Gallery</title>
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap"
-    rel="stylesheet"
-  >
-
-  <!-- Version number forces browsers to load the newest files -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css?v=40">
   <script src="./gallery.js?v=32" defer></script>
 </head>
-
 <body class="gate-open">
-<div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
-<div class="gate-panel"><div class="monogram gate-monogram">A<span>.</span></div>
-<p class="eyebrow">A PRIVATE COLLECTION</p><h1 id="gateTitle">Private Viewing Room</h1>
-<p class="gate-copy">This private archive contains mature artistic photography intended strictly for adults 18 years of age or older.</p>
-<p class="gate-note">By entering, you confirm that you are at least 18 and wish to continue.</p>
-<button class="button button-gold gate-enter" id="enterGallery" type="button">I am 18+ — Enter Gallery</button>
-<button class="button button-ghost gate-exit" id="exitGallery" type="button">Exit</button>
-<span class="gate-foot">DISCRETION • ARTISTRY • PRIVATE VIEWING</span></div></div>
+  <div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+    <div class="gate-panel">
+      <div class="monogram gate-monogram">A<span>.</span></div>
+      <h1 id="gateTitle">Private Viewing Room</h1>
+      <p class="gate-copy">This private archive contains mature artistic photography intended strictly for adults 18 years of age or older.</p>
+      <p class="gate-note">By entering, you confirm that you are at least 18 and wish to continue.</p>
+      <button class="button button-gold gate-enter" id="enterGallery" type="button">I am 18+ — Enter Gallery</button>
+      <button class="button button-ghost gate-exit" id="exitGallery" type="button">Exit</button>
+    </div>
+  </div>
 
   <header class="site-nav">
-    <a class="brand" href="#top"><span class="monogram">A<span>.</span></span><span class="brand-name">STUDIO ARCHIVE</span></a>
-
+    <a class="brand" href="#top">
+      <span class="monogram">A<span>.</span></span>
+      <span class="brand-name">STUDIO ARCHIVE</span>
+    </a>
     <nav>
-      <a href="#recent">Collections</a><a href="#about">About</a><a href="#access">Access</a>
+      <a href="#recent">Collections</a>
+      <a href="#photos">Photos</a>
+      <a href="#videos">Videos</a>
     </nav>
     <a class="nav-cta" href="#access">Unlock Full Access ↗</a>
   </header>
 
-
   <main id="top">
-
-    <!-- ==============================
-         HERO
-         ============================== -->
-
-    <section class="hero">
-
-      <img
-        id="heroImage"
-        class="hero-photo"
-        alt=""
-      >
-
+    <section class="hero" aria-label="Gallery">
+      <img id="heroImage" class="hero-photo" alt="">
       <div class="hero-shade"></div>
-
-      <div class="hero-copy">
-
-        <p class="eyebrow">A STUDY IN LIGHT, FORM & INTIMACY</p>
-
-        <h1>Art deserves<br><em>to be discovered.</em></h1><p class="hero-subtitle">An intimate archive of photographs, moving images, and moments worth keeping.</p>
-
-        <a
-          class="hero-btn"
-          href="#recent"
-        >
-          EXPLORE THE COLLECTIONS <span>↘</span>
-        </a>
-
-      </div>
-
-      <div class="hero-side">
-        GALLERY / 2026
-      </div>
-
     </section>
 
-
-    <!-- ==============================
-         RECENTLY ADDED
-         ============================== -->
-
-    <section class="intro section-wrap" id="about"><p class="eyebrow">BEHIND THE ARCHIVE</p><p class="intro-line">A private space where <em>mood becomes memory</em> and every frame tells its own story.</p></section>
-
-    <section
-      id="recent"
-      class="portfolio-section recent-section"
-    >
-
+    <section id="recent" class="portfolio-section recent-section">
       <div class="section-head">
-
-        <div>
-
-          <p class="eyebrow">
-            FRESH CONTENT
-          </p>
-
-          <h2>Selected <em>Collections</em></h2>
-
-        </div>
-
-        <div
-          id="recentCount"
-          class="count"
-        ></div>
-
+        <div><h2>Recently Added</h2></div>
+        <div id="recentCount" class="count"></div>
       </div>
-
-      <div
-        id="recentGrid"
-        class="feature-grid"
-      ></div>
-
+      <div id="recentGrid" class="feature-grid"></div>
     </section>
 
-
-    <!-- ==============================
-         PHOTOS
-         ============================== -->
-
-    <section
-      id="photos"
-      class="portfolio-section"
-    >
-
+    <section id="photos" class="portfolio-section">
       <div class="section-head">
-
-        <div>
-
-          <p class="eyebrow">
-            SELECTED WORK
-          </p>
-
-          <h2>Photographic <em>Studies</em></h2>
-
-        </div>
-
-        <div
-          id="photoCount"
-          class="count"
-        ></div>
-
+        <div><h2>Photos</h2></div>
+        <div id="photoCount" class="count"></div>
       </div>
-
-      <div
-        id="photoGrid"
-        class="photo-grid"
-      ></div>
-
+      <div id="photoGrid" class="photo-grid"></div>
     </section>
 
-
-    <!-- ==============================
-         VIDEOS
-         ============================== -->
-
-    <section
-      id="videos"
-      class="portfolio-section"
-    >
-
+    <section id="videos" class="portfolio-section">
       <div class="section-head">
-
-        <div>
-
-          <p class="eyebrow">
-            IN MOTION
-          </p>
-
-          <h2>Moving <em>Portraits</em></h2>
-
-        </div>
-
-        <div
-          id="videoCount"
-          class="count"
-        ></div>
-
+        <div><h2>Videos</h2></div>
+        <div id="videoCount" class="count"></div>
       </div>
-
-      <div
-        id="videoGrid"
-        class="video-grid"
-      ></div>
-
+      <div id="videoGrid" class="video-grid"></div>
     </section>
 
-  <section class="access-section" id="access"><div class="access-inner"><p class="eyebrow">THE ARCHIVE AWAITS</p><h2>Step beyond<br><em>the preview.</em></h2><p>For private access, explore the available collections above.</p><a class="button button-gold" href="#recent">Request Private Access ↗</a></div></section>
+    <section class="access-section" id="access">
+      <div class="access-inner">
+        <h2>Private Access</h2>
+        <a class="button button-gold" href="#recent">View Collections</a>
+      </div>
+    </section>
   </main>
 
-
-  <!-- ==============================
-       FOOTER
-       ============================== -->
-
-  <footer><a class="quick-exit" id="quickExit" href="https://www.google.com/">Quick Exit ↗</a>
-
-    <span>
-      PRIVATE GALLERY
-    </span>
-
-    <span>
-      PHOTO • VIDEO
-    </span>
-
+  <footer>
+    <a class="quick-exit" id="quickExit" href="https://www.google.com/">Quick Exit ↗</a>
+    <span>PRIVATE GALLERY</span>
   </footer>
 
-
-  <!-- ==============================
-       PHOTO / VIDEO MODAL
-       ============================== -->
-
-  <div
-    id="modal"
-    class="modal"
-    aria-hidden="true"
-  >
-
+  <div id="modal" class="modal" aria-hidden="true">
     <div class="modal-inner">
-
       <div class="modal-bar">
-
-        <div
-          id="modalTitle"
-          class="modal-title"
-        >
-          Preview
-        </div>
-
-        <button
-          id="closeBtn"
-          class="close"
-          type="button"
-        >
-          CLOSE ×
-        </button>
-
+        <div id="modalTitle" class="modal-title">Preview</div>
+        <button id="closeBtn" class="close" type="button">CLOSE ×</button>
       </div>
-
-      <div
-        id="modalContent"
-        class="modal-content"
-      ></div>
-
+      <div id="modalContent" class="modal-content"></div>
     </div>
-
   </div>
 
-
   <noscript>
-
-    <div class="js-warning">
-      This gallery requires JavaScript to display the media.
-    </div>
-
+    <div class="js-warning">This gallery requires JavaScript to display the media.</div>
   </noscript>
 
-<script>
-(()=>{const gate=document.getElementById('ageGate'),enter=document.getElementById('enterGallery'),exit=document.getElementById('exitGallery'),quick=document.getElementById('quickExit');const dismiss=()=>{gate.classList.add('dismissed');document.body.classList.remove('gate-open');sessionStorage.setItem('studioArchiveAgeConfirmed','yes')};if(sessionStorage.getItem('studioArchiveAgeConfirmed')==='yes')dismiss();enter.addEventListener('click',dismiss);const leave=()=>location.replace('https://www.google.com/');exit.addEventListener('click',leave);quick.addEventListener('click',e=>{e.preventDefault();leave()});document.addEventListener('contextmenu',e=>{if(e.target.closest('.hero,.feature-grid,.photo-grid,.video-grid,.modal-content'))e.preventDefault()});document.addEventListener('dragstart',e=>{if(e.target.closest('img,video'))e.preventDefault()});})();
-</script>
+  <script>
+    (() => {
+      const gate = document.getElementById('ageGate');
+      const enter = document.getElementById('enterGallery');
+      const exit = document.getElementById('exitGallery');
+      const quick = document.getElementById('quickExit');
+      const dismiss = () => {
+        gate.classList.add('dismissed');
+        document.body.classList.remove('gate-open');
+        sessionStorage.setItem('studioArchiveAgeConfirmed', 'yes');
+      };
+      if (sessionStorage.getItem('studioArchiveAgeConfirmed') === 'yes') dismiss();
+      enter.addEventListener('click', dismiss);
+      const leave = () => location.replace('https://www.google.com/');
+      exit.addEventListener('click', leave);
+      quick.addEventListener('click', event => {
+        event.preventDefault();
+        leave();
+      });
+      document.addEventListener('contextmenu', event => {
+        if (event.target.closest('.hero,.feature-grid,.photo-grid,.video-grid,.modal-content')) event.preventDefault();
+      });
+      document.addEventListener('dragstart', event => {
+        if (event.target.closest('img,video')) event.preventDefault();
+      });
+    })();
+  </script>
 </body>
 </html>
