@@ -3,110 +3,86 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#100509">
+  <meta name="theme-color" content="#040405">
 
-  <title>Private Gallery | Photos &amp; Videos</title>
+  <title>Studio Archive — Private Gallery</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <link
-    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600&family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap"
     rel="stylesheet"
   >
 
   <!-- Version number forces browsers to load the newest files -->
-  <link rel="stylesheet" href="./styles.css?v=32">
-
-  <script src="./gallery.js?v=33" defer></script>
-<style>
-/* November Birthday Month: presentation only; gallery and access scripts stay unchanged. */
-:root{--bg:#09070c;--panel:#160f17;--accent:#ebbad0;--glow:#eaa3c733;--border:#ddbad033}
-body{background:radial-gradient(ellipse at 90% 12%,#6e294329,transparent 40%),var(--bg)}
-.site-nav{position:relative;background:#09070cf5;border-bottom:1px solid var(--border);flex-wrap:wrap;gap:14px}
-.brand{font:500 clamp(17px,2vw,24px) "Playfair Display",Georgia,serif;letter-spacing:.12em}
-.site-nav nav{gap:clamp(12px,2vw,27px)}
-.birthday-hero{display:grid;grid-template-columns:1.04fr 1fr;max-width:1440px;margin:auto;min-height:710px}
-.birthday-portrait{position:relative;overflow:hidden;min-height:710px}
-.birthday-portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 18%;transform:scale(1.45);transform-origin:68% 18%}
-.birthday-portrait:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 68%,#09070c),linear-gradient(0deg,#09070c,transparent 23%)}
-.birthday-copy{align-self:center;text-align:center;padding:65px 30px 65px 12px;position:relative}
-.birthday-kicker{font-size:10px;line-height:1.9;letter-spacing:.26em;color:#dfbfd0}
-.birthday-copy h1{margin:25px 0 0;font-weight:400}
-.birthday-script{display:block;font:400 clamp(80px,9vw,145px)/1.05 "Great Vibes",cursive;color:#f2bad2;text-shadow:0 0 35px #e56c9c44}
-.birthday-month{display:block;font:500 clamp(38px,4.7vw,70px)/1.15 "Playfair Display",Georgia,serif;letter-spacing:.14em;text-transform:uppercase;background:linear-gradient(120deg,#b8b7c0,#fff,#a6a3af);background-clip:text;-webkit-background-clip:text;color:transparent}
-.birthday-edition{display:block;margin:20px 0;font:400 clamp(15px,1.8vw,23px)/1.6 "Playfair Display",Georgia,serif;letter-spacing:.13em;color:#e4dce5}
-.birthday-divider{display:flex;align-items:center;justify-content:center;gap:18px;color:#ddbad0;margin:22px 0}
-.birthday-divider:before,.birthday-divider:after{content:"";width:65px;height:1px;background:#c58cac80}
-.birthday-intro,.birthday-caption{font-size:12px;line-height:2;letter-spacing:.13em;color:#cdbfcb}
-.birthday-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:27px}
-.birthday-button{display:inline-flex;justify-content:center;align-items:center;min-height:50px;padding:16px 24px;border:1px solid #ffe7f4;background:linear-gradient(120deg,#dba8bd,#f6d6e1,#dca4bd);color:#21131f;font-size:10px;font-weight:700;line-height:1.6;letter-spacing:.13em;text-transform:uppercase;box-shadow:0 6px 28px #f0a1cc25;transition:transform .2s}
-.birthday-button:hover{transform:translateY(-2px)}
-.birthday-secondary{background:transparent;color:#f2c3d9;border-color:#b984a0;box-shadow:none}
-.birthday-button:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:5px}
-.birthday-collection{width:min(1100px,90vw);margin:auto;padding:54px 0 80px;text-align:center;border-top:1px solid var(--border)}
-.birthday-collection h2{font:400 clamp(30px,4vw,48px)/1.25 "Playfair Display",Georgia,serif;margin:12px 0}
-.birthday-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:36px 0 50px}
-.birthday-cards figure{margin:0;background:#160f17;border:1px solid #d4a0ba58;overflow:hidden}
-.birthday-cards img{display:block;width:100%;height:390px;object-fit:cover;object-position:center 20%}
-.birthday-cards figcaption{font:400 20px "Playfair Display",Georgia,serif;padding:20px 10px;color:#eadbe4}
-.birthday-gift{scroll-margin-top:25px;padding:42px 22px;border:1px solid #e9b5d080;background:linear-gradient(135deg,#2b1426,#100a14 65%,#351b2c);box-shadow:0 0 45px #e889bb16}
-.birthday-gift h2{color:#f6c3d8}
-.birthday-gift>p:not(.birthday-kicker){font-size:13px;line-height:2;color:#e6cbd9;margin:20px 0 26px}
-.birthday-gift small{display:block;color:#c7b3c1;font-size:11px;line-height:1.8;margin-top:20px}
-.section-head h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(30px,5vw,65px);line-height:1.15}
-.portfolio-section{scroll-margin-top:25px}
-.feature-badge{color:#21131f}
-@media(max-width:760px){
-.birthday-hero{display:block;min-height:0}.birthday-portrait{height:460px;min-height:0}
-.birthday-portrait img{object-position:66% 15%;transform:scale(1.6);transform-origin:66% 15%}
-.birthday-portrait:after{background:linear-gradient(0deg,#09070c,transparent 48%)}
-.birthday-copy{padding:0 20px 55px;margin-top:-20px}.birthday-script{font-size:94px}
-.birthday-month{font-size:43px}.birthday-edition{font-size:17px}
-.birthday-cards{grid-template-columns:1fr;max-width:410px;margin:30px auto 40px}.birthday-cards img{height:auto;aspect-ratio:4/5}
-.birthday-collection{padding-top:35px}.site-nav nav a:first-child{display:inline}
-.site-nav nav a{font-size:9px;letter-spacing:.1em}.site-nav{padding:18px 5vw}
-.section-head{flex-wrap:wrap}.section-head h2{font-size:clamp(30px,9vw,50px)}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-.birthday-vip{width:min(1100px,90vw);margin:0 auto 55px;padding:42px 28px;text-align:center;border:1px solid #e8b5d1;background:linear-gradient(135deg,#2a1026,#0b0810 64%,#281529)}.birthday-vip h2{font:400 clamp(30px,4vw,48px)/1.2 "Playfair Display",Georgia,serif;color:#f8d9e8}.birthday-vip p{color:#e9cddc;font-size:14px;line-height:1.9}.birthday-vip .vip-price{font:600 38px Georgia,serif;color:#fff}.birthday-vip .vip-note{font-size:12px;color:#cfb9c7;max-width:670px;margin:18px auto}
-:root{--bg:#21100b;--panel:#351b12;--accent:#e8ad70;--glow:#b85b2833;--border:#b979484d}body{background:radial-gradient(ellipse at 80% 5%,#71341955,transparent 55%),var(--bg)}.site-nav{background:#21100bf5}.thanksgiving-hero{min-height:480px;background:repeating-linear-gradient(3deg,#ffffff03 0px,#ffffff03 2px,transparent 3px,transparent 13px),linear-gradient(125deg,#492318,#21100b 65%,#492318)}.thanksgiving-art{display:flex;align-items:center;justify-content:center;gap:12px;font-size:clamp(40px,8vw,120px);min-height:300px}.thanksgiving-art span:nth-child(2){font-size:1.6em}.birthday-script{color:#f4d7ad;text-shadow:none;font-size:clamp(55px,7vw,110px)}.birthday-month{background:none;color:#e7a05b}.birthday-kicker,.birthday-edition,.birthday-intro,.birthday-caption{color:#f0d6b8}.birthday-divider{color:#d98c49}.birthday-button{background:#8e3c24;color:#fff1dd;border-color:#ce965f;box-shadow:none}.birthday-secondary{background:transparent;color:#f0d6b8}.birthday-gift,.birthday-vip{background:linear-gradient(135deg,#51251b,#29150e);border-color:#b97948;box-shadow:none}.birthday-gift h2,.birthday-vip h2,.birthday-gift>p:not(.birthday-kicker),.birthday-vip p,.birthday-vip .vip-note{color:#f0d6b8}.birthday-collection{padding:28px 0}.feature-badge{color:#21100b}@media(max-width:760px){.thanksgiving-art{min-height:180px;font-size:52px}.birthday-copy{margin-top:0;padding:15px 20px 45px}.birthday-script{font-size:clamp(48px,12vw,80px)}.birthday-month{font-size:36px}}/* Christmas presentation override */
-:root{--bg:#100509;--panel:#290a12;--accent:#f0d8d9;--glow:#e32b4933;--border:#bd687b66}
-body{background:radial-gradient(ellipse at 80% 5%,#71132377,transparent 55%),var(--bg)}
-.site-nav{background:#100509f5}
-.thanksgiving-hero{background:radial-gradient(ellipse at 25% 45%,#9e152c88,transparent 45%),linear-gradient(125deg,#390b15,#100509 65%,#390b15)}
-.thanksgiving-art{color:#f5e5e8;text-shadow:0 0 25px #ff6688}
-.birthday-script{color:#fff0f2;text-shadow:0 0 28px #d92a48}
-.birthday-month{color:#e33a52}
-.birthday-kicker,.birthday-edition,.birthday-intro,.birthday-caption{color:#f1d4d9}
-.birthday-divider{color:#f1d4d9}
-.birthday-button{background:linear-gradient(#c92836,#6b0611);color:#fff;border-color:#e7a5b0;box-shadow:0 0 17px #f4314344}
-.birthday-secondary{background:transparent;color:#f1d4d9}
-.birthday-gift,.birthday-vip{background:linear-gradient(135deg,#420b17,#130609);border-color:#bd687b}
-.birthday-gift h2,.birthday-vip h2,.birthday-gift>p:not(.birthday-kicker),.birthday-vip p,.birthday-vip .vip-note{color:#f1d4d9}
-.feature-badge{color:#100509}
-.holiday-mischief{text-align:center;padding:35px 20px;margin:0 auto 35px;max-width:1100px;background:radial-gradient(ellipse at 20% 40%,#244622,#19090e 65%);border:1px solid var(--border)}
-.holiday-mischief h2{font:400 clamp(28px,4vw,48px) "Playfair Display",Georgia,serif;color:#e9f4d9}
-.holiday-mischief em{font-family:"Great Vibes",cursive;color:#b9ed8e}
-.birthday-script{font-size:clamp(48px,7vw,100px)}@media(max-width:760px){.birthday-script{font-size:clamp(48px,11vw,78px)}}.thanksgiving-hero{position:relative;overflow:hidden;border-bottom:1px solid #bda78b66;background:radial-gradient(ellipse at 20% 40%,#8c172d,transparent 55%),linear-gradient(120deg,#350b17,#100509 75%)}.thanksgiving-art{background-image:radial-gradient(circle,#fff9 1px,transparent 2px),radial-gradient(circle,#fff5 1px,transparent 2px);background-size:47px 53px,83px 71px}.holiday-ornament{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;width:min(300px,65vw);aspect-ratio:1;border-radius:50%;border:2px solid #e5d5b6;box-shadow:inset 0 0 45px #f7c9b733,0 0 60px #e74c5b44;background:radial-gradient(circle at 35% 25%,#b92c40,#4b0716 75%);font-size:24px;color:#f8e9d5}.holiday-ornament strong{font:500 clamp(70px,10vw,130px)/1 "Playfair Display",Georgia,serif}.holiday-ornament small{font:500 13px Inter,sans-serif;letter-spacing:.35em;margin:12px}.holiday-ornament:before{content:"";position:absolute;top:-20px;width:45px;height:22px;background:linear-gradient(90deg,#a38b65,#f5e6c9,#a38b65);border-radius:4px}.birthday-script{color:#fff5e9}.birthday-month{color:#f4d9bd}.holiday-mischief{margin:30px auto;width:min(1100px,90vw);border-color:#65894d}.birthday-gift,.birthday-vip{border-color:#bda78b88}.birthday-secondary{border-color:#cbb99d}.birthday-divider:before,.birthday-divider:after{background:#cbb99d88}@media(max-width:760px){.thanksgiving-art{min-height:280px;padding:35px 0}.holiday-ornament{width:200px}.birthday-copy{padding-bottom:40px}}</style>
+  <link rel="stylesheet" href="./styles.css?v=40">
+  <script src="./gallery.js?v=32" defer></script>
 </head>
 
-<body>
+<body class="gate-open">
+<div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+<div class="gate-panel"><div class="monogram gate-monogram">A<span>.</span></div>
+<p class="eyebrow">A PRIVATE COLLECTION</p><h1 id="gateTitle">Private Viewing Room</h1>
+<p class="gate-copy">This private archive contains mature artistic photography intended strictly for adults 18 years of age or older.</p>
+<p class="gate-note">By entering, you confirm that you are at least 18 and wish to continue.</p>
+<button class="button button-gold gate-enter" id="enterGallery" type="button">I am 18+ — Enter Gallery</button>
+<button class="button button-ghost gate-exit" id="exitGallery" type="button">Exit</button>
+<span class="gate-foot">DISCRETION • ARTISTRY • PRIVATE VIEWING</span></div></div>
 
   <header class="site-nav">
-    <a class="brand" href="#top">
-      PRIVATE<span>.</span>
-    </a>
+    <a class="brand" href="#top"><span class="monogram">A<span>.</span></span><span class="brand-name">STUDIO ARCHIVE</span></a>
 
     <nav>
-      <a href="#recent">Recently Added</a>
-      <a href="#photos">Photos</a>
-      <a href="#videos">Video</a>
+      <a href="#recent">Collections</a><a href="#about">About</a><a href="#access">Access</a>
     </nav>
+    <a class="nav-cta" href="#access">Unlock Full Access ↗</a>
   </header>
 
 
   <main id="top">
+
+    <!-- ==============================
+         HERO
+         ============================== -->
+
+    <section class="hero">
+
+      <img
+        id="heroImage"
+        class="hero-photo"
+        alt=""
+      >
+
+      <div class="hero-shade"></div>
+
+      <div class="hero-copy">
+
+        <p class="eyebrow">A STUDY IN LIGHT, FORM & INTIMACY</p>
+
+        <h1>Art deserves<br><em>to be discovered.</em></h1><p class="hero-subtitle">An intimate archive of photographs, moving images, and moments worth keeping.</p>
+
+        <a
+          class="hero-btn"
+          href="#recent"
+        >
+          EXPLORE THE COLLECTIONS <span>↘</span>
+        </a>
+
+      </div>
+
+      <div class="hero-side">
+        GALLERY / 2026
+      </div>
+
+    </section>
+
+
+    <!-- ==============================
+         RECENTLY ADDED
+         ============================== -->
+
+    <section class="intro section-wrap" id="about"><p class="eyebrow">BEHIND THE ARCHIVE</p><p class="intro-line">A private space where <em>mood becomes memory</em> and every frame tells its own story.</p></section>
 
     <section
       id="recent"
@@ -121,9 +97,7 @@ body{background:radial-gradient(ellipse at 80% 5%,#71132377,transparent 55%),var
             FRESH CONTENT
           </p>
 
-          <h2>
-            RECENTLY <span>ADDED</span>
-          </h2>
+          <h2>Selected <em>Collections</em></h2>
 
         </div>
 
@@ -159,9 +133,7 @@ body{background:radial-gradient(ellipse at 80% 5%,#71132377,transparent 55%),var
             SELECTED WORK
           </p>
 
-          <h2>
-            PHOTO <span>GALLERY</span>
-          </h2>
+          <h2>Photographic <em>Studies</em></h2>
 
         </div>
 
@@ -197,9 +169,7 @@ body{background:radial-gradient(ellipse at 80% 5%,#71132377,transparent 55%),var
             IN MOTION
           </p>
 
-          <h2>
-            FEATURED <span>VIDEO</span>
-          </h2>
+          <h2>Moving <em>Portraits</em></h2>
 
         </div>
 
@@ -217,6 +187,7 @@ body{background:radial-gradient(ellipse at 80% 5%,#71132377,transparent 55%),var
 
     </section>
 
+  <section class="access-section" id="access"><div class="access-inner"><p class="eyebrow">THE ARCHIVE AWAITS</p><h2>Step beyond<br><em>the preview.</em></h2><p>For private access, explore the available collections above.</p><a class="button button-gold" href="#recent">Request Private Access ↗</a></div></section>
   </main>
 
 
@@ -224,7 +195,7 @@ body{background:radial-gradient(ellipse at 80% 5%,#71132377,transparent 55%),var
        FOOTER
        ============================== -->
 
-  <footer>
+  <footer><a class="quick-exit" id="quickExit" href="https://www.google.com/">Quick Exit ↗</a>
 
     <span>
       PRIVATE GALLERY
@@ -286,5 +257,8 @@ body{background:radial-gradient(ellipse at 80% 5%,#71132377,transparent 55%),var
 
   </noscript>
 
+<script>
+(()=>{const gate=document.getElementById('ageGate'),enter=document.getElementById('enterGallery'),exit=document.getElementById('exitGallery'),quick=document.getElementById('quickExit');const dismiss=()=>{gate.classList.add('dismissed');document.body.classList.remove('gate-open');sessionStorage.setItem('studioArchiveAgeConfirmed','yes')};if(sessionStorage.getItem('studioArchiveAgeConfirmed')==='yes')dismiss();enter.addEventListener('click',dismiss);const leave=()=>location.replace('https://www.google.com/');exit.addEventListener('click',leave);quick.addEventListener('click',e=>{e.preventDefault();leave()});document.addEventListener('contextmenu',e=>{if(e.target.closest('.hero,.feature-grid,.photo-grid,.video-grid,.modal-content'))e.preventDefault()});document.addEventListener('dragstart',e=>{if(e.target.closest('img,video'))e.preventDefault()});})();
+</script>
 </body>
 </html>
