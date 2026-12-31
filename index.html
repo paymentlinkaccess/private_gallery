@@ -1,38 +1,66 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080504">
 <title>The Private Gallery</title>
 <meta name="description" content="Exclusive access to private photos, videos, and daily content.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#080504}body{display:flex;justify-content:center}.design{position:relative;width:min(100%,1185px);aspect-ratio:1185/1327;overflow:hidden}.design>img{display:block;width:100%;height:100%;object-fit:contain}.hotspot{position:absolute;display:block;background:transparent;border:0;cursor:pointer}.hotspot:focus-visible{outline:3px solid #f4c1a9;outline-offset:2px;border-radius:8px}.unlock{left:5.2%;top:29.8%;width:34%;height:6.3%}.private-info{left:8%;top:43.2%;width:25%;height:20%}.private-buy{left:8.2%;top:65.1%;width:25%;height:4.1%}.daily-buy{left:37.7%;top:65.1%;width:24%;height:4.1%}.vip-buy{left:65.5%;top:65.1%;width:26%;height:4.1%}.chat{left:5%;top:74%;width:28%;height:8%}.custom{left:35%;top:74%;width:30%;height:8%}.support{left:67%;top:74%;width:28%;height:8%}
-.dialog{position:fixed;inset:0;z-index:20;display:none;place-items:center;padding:20px;background:#000c}.dialog.open{display:grid}.panel{width:min(420px,100%);background:#120b08;color:#f7dfd3;border:1px solid #d99a7e;border-radius:12px;padding:24px;text-align:center;font:15px Arial,sans-serif;box-shadow:0 12px 50px #000}.panel h2{font:32px Georgia,serif;color:#f0b99f;margin:0 0 10px}.counts{display:flex;justify-content:center;gap:32px;margin:18px 0}.counts strong{display:block;font:34px Georgia,serif;color:#f0b99f}.thumbs{display:flex;justify-content:center;gap:6px;margin:12px 0 20px}.thumbs img{width:48px;height:58px;object-fit:cover;filter:blur(4px);border:1px solid #d99a7e;border-radius:4px}.panel a,.close{display:inline-block;background:linear-gradient(110deg,#9b5039,#efb59a,#9e523c);color:#170b07;text-decoration:none;border:1px solid #f1b99e;border-radius:5px;padding:12px 20px;font-weight:bold}.close{margin-left:8px;cursor:pointer}.panel .note{color:#d8b9aa;font-size:12px;line-height:1.5}
-@media(max-width:600px){.dialog{padding:12px}.panel{padding:20px}}
+:root{--copper:#e9ad91;--copper2:#b96f53;--cream:#f8e8df;--ink:#080504;--line:#d9957580}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#080504;color:var(--cream);font-family:"DM Sans",Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit}.page{width:min(100%,1185px);margin:auto;background:#080504;position:relative;overflow:hidden}
+.hero{height:clamp(490px,62vw,720px);position:relative;overflow:hidden;background:#080504}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.12),transparent 54%),linear-gradient(0deg,#080504 0%,transparent 20%);pointer-events:none}
+.hero-copy{position:absolute;z-index:2;left:5.5%;top:6%;width:48%;text-shadow:0 2px 12px #000}
+.script{font-family:"Great Vibes",cursive;color:var(--copper);font-size:clamp(40px,7vw,88px);line-height:.95}
+.hero h1{font:clamp(48px,8.4vw,105px)/.86 "Playfair Display",Georgia,serif;letter-spacing:-.055em;margin:0;color:#f8d6c5;text-shadow:0 2px 14px #000}
+.tagline{font-size:clamp(9px,1.2vw,14px);letter-spacing:.28em;margin:22px 0 5px}
+.subline{font:clamp(18px,2.6vw,30px) "Great Vibes",cursive;color:#f5d1c0;margin:0 0 22px}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:18px;background:linear-gradient(110deg,#a8563d,#f4b69b 48%,#b7654b);color:#160905;border:2px solid #f4c1a9;border-radius:7px;padding:12px 24px;font:700 clamp(14px,1.8vw,22px) "Playfair Display",Georgia,serif;box-shadow:0 0 16px #d98a6b66}
+.button:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.packages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative;margin-top:-4px;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at center,#21120d 0%,#090605 72%)}
+.package{min-width:0;text-align:center;padding:20px clamp(10px,2.2vw,28px) 28px;position:relative;border-right:1px solid var(--line)}
+.package:last-child{border:0}.pkg-icon{width:clamp(74px,11vw,120px);height:clamp(74px,11vw,120px);border:3px solid var(--copper);border-radius:50%;display:grid;place-items:center;margin:0 auto 16px;color:var(--copper);font-size:clamp(32px,4vw,48px);box-shadow:0 0 15px #c77c5c55,inset 0 0 16px #c77c5c22}
+.package h2{font:clamp(20px,2.7vw,34px)/1 "Playfair Display",Georgia,serif;margin:0;color:#f8d9ca}
+.pkg-script{font:clamp(34px,5.2vw,62px)/.95 "Great Vibes",cursive;color:var(--copper);white-space:nowrap}
+.diamond{color:var(--copper);font-size:22px;margin:6px 0 12px}
+.price{font:clamp(38px,5vw,60px)/1 "Playfair Display",Georgia,serif;color:#f4c4ad}
+.price small{font:14px "DM Sans",sans-serif;color:var(--cream)}
+.package p{font-size:clamp(9px,1.1vw,13px);letter-spacing:.11em;line-height:1.5;margin:8px 0 17px}
+.package .button{width:100%;max-width:300px;padding:10px 8px;font-size:clamp(12px,1.5vw,18px);gap:10px}
+.details-toggle{border:0;background:transparent;color:var(--copper);text-decoration:underline;text-underline-offset:4px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;margin:0 0 12px}
+.preview{display:none;margin:0 auto 15px;max-width:270px;padding:12px;border:1px solid var(--line);background:#100906;border-radius:7px}
+.preview.open{display:block}.counts{display:flex;justify-content:center;gap:25px;font-size:10px;letter-spacing:.12em}.counts strong{display:block;font:28px "Playfair Display",serif;color:var(--copper)}
+.thumbs{display:flex;justify-content:center;gap:5px;margin:10px 0}.thumbs img{width:34px;height:42px;object-fit:cover;filter:blur(3px) brightness(.8);border:1px solid var(--copper2);border-radius:3px}
+.contact-row{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line);background:linear-gradient(90deg,#0a0604,#1a0d08,#0a0604);padding:20px 0}
+.contact{display:flex;align-items:center;justify-content:center;gap:14px;padding:8px 12px;border-right:1px solid var(--line);min-width:0}.contact:last-child{border:0}.contact .ico{font-size:clamp(28px,4vw,44px);color:var(--copper)}.contact strong{display:block;font:clamp(17px,2.3vw,28px) "Playfair Display",serif;color:#f2c6b2}.contact small{font-size:clamp(9px,1vw,12px);color:#e6d2c8;line-height:1.4}
+.footer{text-align:center;padding:22px 12px 30px;color:var(--copper);letter-spacing:.35em;font-size:11px;background:#080504}
+@media(max-width:640px){.hero{height:490px}.hero-photo{object-position:52% top}.hero-copy{top:7%;left:5%;width:53%}.hero h1{font-size:clamp(43px,10vw,65px)}.script{font-size:clamp(38px,9vw,56px)}.tagline{letter-spacing:.17em;font-size:9px}.subline{font-size:20px}.hero .button{padding:10px 12px;font-size:13px}.packages{grid-template-columns:1fr}.package{border-right:0;border-bottom:1px solid var(--line);padding:24px 18px}.package:last-child{border-bottom:0}.pkg-icon{width:78px;height:78px}.package h2{font-size:25px}.pkg-script{font-size:48px}.price{font-size:48px}.package p{font-size:11px}.package .button{font-size:16px}.contact-row{grid-template-columns:1fr;padding:8px 16px}.contact{justify-content:flex-start;border-right:0;border-bottom:1px solid var(--line);padding:13px 8px}.contact:last-child{border-bottom:0}.contact .ico{width:42px;text-align:center}.contact strong{font-size:22px}}
 </style>
 </head>
-<body>
-<main class="design" aria-label="The Private Gallery homepage">
-<img src="./private-gallery-homepage-design.webp" alt="The Private Gallery homepage design with leopard-print trim, copper satin styling, private gallery, daily feed, diamond VIP bundle, chat, custom requests and support.">
-<a class="hotspot unlock" href="#packages" aria-label="Unlock access"></a>
-<a class="hotspot private-info" href="#private-details" aria-label="View Private Gallery package details" onclick="document.getElementById('privateDetails').classList.add('open');return false"></a>
-<a class="hotspot private-buy" href="https://buy.stripe.com/eVq7sL6Op0pO39se8q7kc0q" target="_blank" rel="noopener" aria-label="Buy Private Gallery access for $35"></a>
-<a class="hotspot daily-buy" href="https://buy.stripe.com/9B6fZhgoZfkI9xQ4xQ7kc0m" target="_blank" rel="noopener" aria-label="Subscribe to Daily Feed for $15.99 per month"></a>
-<a class="hotspot vip-buy" href="./support.html?category=custom_request" aria-label="Ask about the $45 Diamond VIP Bundle"></a>
-<a class="hotspot chat" href="./support.html?category=chat" aria-label="Chat"></a>
-<a class="hotspot custom" href="./support.html?category=custom_request" aria-label="Custom requests"></a>
-<a class="hotspot support" href="./support.html?category=support" aria-label="Support"></a>
-</main>
-<section id="privateDetails" class="dialog" role="dialog" aria-modal="true" aria-labelledby="privateTitle">
-<div class="panel">
-<h2 id="privateTitle">Private Gallery Access</h2>
-<p class="note">Your one-time access includes the complete private collection.</p>
-<div class="counts"><span><strong>68</strong>PHOTOS</span><span><strong>17</strong>VIDEOS</span></div>
-<div class="thumbs"><img src="./photo/photo1.jpeg" alt="Blurred preview"><img src="./photo/photo2.jpeg" alt="Blurred preview"><img src="./photo/photo3.jpeg" alt="Blurred preview"><img src="./photo/photo4.jpeg" alt="Blurred preview"><img src="./photo/photo5.jpeg" alt="Blurred preview"></div>
-<a href="https://buy.stripe.com/eVq7sL6Op0pO39se8q7kc0q" target="_blank" rel="noopener">GET ACCESS — $35</a>
-<button class="close" type="button" onclick="document.getElementById('privateDetails').classList.remove('open')">Close</button>
-</div>
+<body><main class="page" id="top">
+<section class="hero" aria-label="The Private Gallery">
+<img class="hero-photo" src="./private-gallery-homepage-design.webp" alt="Portrait with leopard-print trim and black satin styling">
+<div class="hero-copy">
+<div class="script">The Private</div><h1>GALLERY</h1>
+<p class="tagline">EXCLUSIVE ACCESS TO MY</p><p class="subline">Photos · Videos · Daily Content</p>
+<a class="button" href="#packages">UNLOCK ACCESS <span>›</span></a>
+</div></section>
+<section class="packages" id="packages" aria-label="Access packages">
+<article class="package"><div class="pkg-icon">▧</div><h2>PRIVATE</h2><div class="pkg-script">Gallery</div><div class="diamond">◇</div><div class="price">$35</div><p>ONE-TIME ACCESS</p>
+<button class="details-toggle" type="button" aria-expanded="false" aria-controls="privatePreview" onclick="const p=document.getElementById('privatePreview');const open=p.classList.toggle('open');this.setAttribute('aria-expanded',open)">View what’s included</button>
+<div class="preview" id="privatePreview"><div class="counts"><span><strong>68</strong>PHOTOS</span><span><strong>17</strong>VIDEOS</span></div><p>Full access to the complete private collection.</p><div class="thumbs"><img src="./photo/photo1.jpeg" alt="Blurred photo preview"><img src="./photo/photo2.jpeg" alt="Blurred photo preview"><img src="./photo/photo3.jpeg" alt="Blurred photo preview"><img src="./photo/photo4.jpeg" alt="Blurred photo preview"><img src="./photo/photo5.jpeg" alt="Blurred photo preview"></div></div>
+<a class="button" href="https://buy.stripe.com/eVq7sL6Op0pO39se8q7kc0q" target="_blank" rel="noopener noreferrer">GET ACCESS <span>›</span></a></article>
+<article class="package"><div class="pkg-icon">▦</div><h2>DAILY</h2><div class="pkg-script">Feed</div><div class="diamond">◇</div><div class="price">$15.99<small> /MONTH</small></div><p>NEW PHOTOS &amp; VIDEOS<br>ADDED REGULARLY</p><a class="button" href="https://buy.stripe.com/9B6fZhgoZfkI9xQ4xQ7kc0m" target="_blank" rel="noopener noreferrer">SUBSCRIBE <span>›</span></a></article>
+<article class="package"><div class="pkg-icon">♛</div><h2>DIAMOND</h2><div class="pkg-script">VIP Bundle</div><div class="diamond">◇</div><div class="price">$45</div><p>PRIVATE GALLERY ACCESS +<br>30 DAYS OF DAILY FEED</p><a class="button" href="./support.html?category=custom_request">GET THE BUNDLE <span>›</span></a></article>
 </section>
-</body>
-</html>
+<nav class="contact-row" aria-label="Contact options">
+<a class="contact" href="./support.html?category=chat"><span class="ico">♧</span><span><strong>CHAT</strong><small>Direct, discreet, and personal.</small></span></a>
+<a class="contact" href="./support.html?category=custom_request"><span class="ico">◎</span><span><strong>CUSTOM REQUESTS</strong><small>Have something special in mind?<br>Send your request.</small></span></a>
+<a class="contact" href="./support.html?category=support"><span class="ico">♧</span><span><strong>SUPPORT</strong><small>Questions, access issues, or help.</small></span></a>
+</nav>
+<footer class="footer">◇ &nbsp; PRIVATE &nbsp; • &nbsp; EXCLUSIVE &nbsp; • &nbsp; 18+ &nbsp; ◇</footer>
+</main></body></html>
