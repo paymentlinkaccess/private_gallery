@@ -1,0 +1,9 @@
+{
+  "name": "Private Gallery",
+  "short_name": "Private Gallery",
+  "start_url": "./admin.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080809",
+  "theme_color": "#080809"
+}
