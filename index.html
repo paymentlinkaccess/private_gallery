@@ -1,311 +1,35 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#09070c"><link rel="manifest" href="./manifest.webmanifest">
-
-  <title>Birthday Month — The Diamond Edition | Private Gallery</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600&family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet"
-  >
-
-  <!-- Version number forces browsers to load the newest files -->
-  <link rel="stylesheet" href="./styles.css?v=32">
-
-  <script src="./gallery.js?v=32" defer></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090a0c"><meta name="description" content="Enter the Private Gallery. Choose monthly Gallery Feed access or permanent Full Access.">
+<link rel="manifest" href="./manifest.webmanifest"><title>Private Gallery | Exclusive Access</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css?v=33"><script src="./gallery.js?v=33" defer></script>
 <style>
-/* November Birthday Month: presentation only; gallery and access scripts stay unchanged. */
-:root{--bg:#09070c;--panel:#160f17;--accent:#ebbad0;--glow:#eaa3c733;--border:#ddbad033}
-body{background:radial-gradient(ellipse at 90% 12%,#6e294329,transparent 40%),var(--bg)}
-.site-nav{position:relative;background:#09070cf5;border-bottom:1px solid var(--border);flex-wrap:wrap;gap:14px}
-.brand{font:500 clamp(17px,2vw,24px) "Playfair Display",Georgia,serif;letter-spacing:.12em}
-.site-nav nav{gap:clamp(12px,2vw,27px)}
-.birthday-hero{display:grid;grid-template-columns:1.04fr 1fr;max-width:1440px;margin:auto;min-height:710px}
-.birthday-portrait{position:relative;overflow:hidden;min-height:710px}
-.birthday-portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 18%;transform:scale(1.45);transform-origin:68% 18%}
-.birthday-portrait:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 68%,#09070c),linear-gradient(0deg,#09070c,transparent 23%)}
-.birthday-copy{align-self:center;text-align:center;padding:65px 30px 65px 12px;position:relative}
-.birthday-kicker{font-size:10px;line-height:1.9;letter-spacing:.26em;color:#dfbfd0}
-.birthday-copy h1{margin:25px 0 0;font-weight:400}
-.birthday-script{display:block;font:400 clamp(80px,9vw,145px)/1.05 "Great Vibes",cursive;color:#f2bad2;text-shadow:0 0 35px #e56c9c44}
-.birthday-month{display:block;font:500 clamp(38px,4.7vw,70px)/1.15 "Playfair Display",Georgia,serif;letter-spacing:.14em;text-transform:uppercase;background:linear-gradient(120deg,#b8b7c0,#fff,#a6a3af);background-clip:text;-webkit-background-clip:text;color:transparent}
-.birthday-edition{display:block;margin:20px 0;font:400 clamp(15px,1.8vw,23px)/1.6 "Playfair Display",Georgia,serif;letter-spacing:.13em;color:#e4dce5}
-.birthday-divider{display:flex;align-items:center;justify-content:center;gap:18px;color:#ddbad0;margin:22px 0}
-.birthday-divider:before,.birthday-divider:after{content:"";width:65px;height:1px;background:#c58cac80}
-.birthday-intro,.birthday-caption{font-size:12px;line-height:2;letter-spacing:.13em;color:#cdbfcb}
-.birthday-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:27px}
-.birthday-button{display:inline-flex;justify-content:center;align-items:center;min-height:50px;padding:16px 24px;border:1px solid #ffe7f4;background:linear-gradient(120deg,#dba8bd,#f6d6e1,#dca4bd);color:#21131f;font-size:10px;font-weight:700;line-height:1.6;letter-spacing:.13em;text-transform:uppercase;box-shadow:0 6px 28px #f0a1cc25;transition:transform .2s}
-.birthday-button:hover{transform:translateY(-2px)}
-.birthday-secondary{background:transparent;color:#f2c3d9;border-color:#b984a0;box-shadow:none}
-.birthday-button:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:5px}
-.birthday-collection{width:min(1100px,90vw);margin:auto;padding:54px 0 80px;text-align:center;border-top:1px solid var(--border)}
-.birthday-collection h2{font:400 clamp(30px,4vw,48px)/1.25 "Playfair Display",Georgia,serif;margin:12px 0}
-.birthday-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:36px 0 50px}
-.birthday-cards figure{margin:0;background:#160f17;border:1px solid #d4a0ba58;overflow:hidden}
-.birthday-cards img{display:block;width:100%;height:390px;object-fit:cover;object-position:center 20%}
-.birthday-cards figcaption{font:400 20px "Playfair Display",Georgia,serif;padding:20px 10px;color:#eadbe4}
-.birthday-gift{scroll-margin-top:25px;padding:42px 22px;border:1px solid #e9b5d080;background:linear-gradient(135deg,#2b1426,#100a14 65%,#351b2c);box-shadow:0 0 45px #e889bb16}
-.birthday-gift h2{color:#f6c3d8}
-.birthday-gift>p:not(.birthday-kicker){font-size:13px;line-height:2;color:#e6cbd9;margin:20px 0 26px}
-.birthday-gift small{display:block;color:#c7b3c1;font-size:11px;line-height:1.8;margin-top:20px}
-.section-head h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(30px,5vw,65px);line-height:1.15}
-.portfolio-section{scroll-margin-top:25px}
-.feature-badge{color:#21131f}
-@media(max-width:760px){
-.birthday-hero{display:block;min-height:0}.birthday-portrait{height:460px;min-height:0}
-.birthday-portrait img{object-position:66% 15%;transform:scale(1.6);transform-origin:66% 15%}
-.birthday-portrait:after{background:linear-gradient(0deg,#09070c,transparent 48%)}
-.birthday-copy{padding:0 20px 55px;margin-top:-20px}.birthday-script{font-size:94px}
-.birthday-month{font-size:43px}.birthday-edition{font-size:17px}
-.birthday-cards{grid-template-columns:1fr;max-width:410px;margin:30px auto 40px}.birthday-cards img{height:auto;aspect-ratio:4/5}
-.birthday-collection{padding-top:35px}.site-nav nav a:first-child{display:inline}
-.site-nav nav a{font-size:9px;letter-spacing:.1em}.site-nav{padding:18px 5vw}
-.section-head{flex-wrap:wrap}.section-head h2{font-size:clamp(30px,9vw,50px)}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-.birthday-vip{width:min(1100px,90vw);margin:0 auto 55px;padding:42px 28px;text-align:center;border:1px solid #e8b5d1;background:linear-gradient(135deg,#2a1026,#0b0810 64%,#281529)}.birthday-vip h2{font:400 clamp(30px,4vw,48px)/1.2 "Playfair Display",Georgia,serif;color:#f8d9e8}.birthday-vip p{color:#e9cddc;font-size:14px;line-height:1.9}.birthday-vip .vip-price{font:600 38px Georgia,serif;color:#fff}.birthday-vip .vip-note{font-size:12px;color:#cfb9c7;max-width:670px;margin:18px auto}
+:root{color-scheme:dark;--ink:#090a0c;--silver:#d8dadd;--line:#ffffff20}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 8%,#34383d35,transparent 38%),var(--ink);color:#f2f2f2;font-family:"DM Sans",Arial,sans-serif}a{color:inherit;text-decoration:none}
+.site-nav{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px clamp(20px,6vw,88px);background:#090a0cf2;border-bottom:1px solid var(--line)}.brand{font:500 21px "Playfair Display",Georgia,serif;letter-spacing:.2em}.brand span{color:#aeb3b9}.site-nav nav{display:flex;gap:clamp(14px,2.8vw,38px);flex-wrap:wrap}.site-nav nav a{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#c5c7ca}.site-nav nav a:hover{color:#fff}
+.hero{position:relative;min-height:590px;display:grid;place-items:center;overflow:hidden;text-align:center;padding:90px 22px 100px}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,#08090bef,#111418d9 52%,#08090bf2),repeating-linear-gradient(135deg,transparent 0 7px,#ffffff05 8px 9px);z-index:0}.hero:after{content:"";position:absolute;inset:0;opacity:.16;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23aaa39a' stroke-width='3'%3E%3Cellipse cx='45' cy='45' rx='27' ry='14' transform='rotate(-35 45 45)'/%3E%3Cellipse cx='145' cy='85' rx='34' ry='17' transform='rotate(25 145 85)'/%3E%3Cellipse cx='75' cy='170' rx='25' ry='13' transform='rotate(18 75 170)'/%3E%3Cellipse cx='195' cy='190' rx='20' ry='11' transform='rotate(-30 195 190)'/%3E%3C/g%3E%3C/svg%3E");z-index:0;mask-image:linear-gradient(90deg,#000,transparent 85%)}.hero-inner{position:relative;z-index:1;max-width:850px}.eyebrow{font-size:10px;letter-spacing:.38em;color:#aeb3b9;text-transform:uppercase}.hero h1{font:400 clamp(58px,10vw,118px)/.98 "Playfair Display",Georgia,serif;letter-spacing:.015em;margin:25px 0 18px}.hero h1 span{display:block;color:#aeb3b9;font-style:italic}.hero-copy{max-width:510px;margin:0 auto;color:#b7bbc0;font-size:13px;line-height:2;letter-spacing:.06em}.hero-rule{height:1px;width:92px;margin:30px auto;background:linear-gradient(90deg,transparent,#d5d8dc,transparent)}.hero-links{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:30px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:49px;padding:15px 24px;border:1px solid #c5c9ce;background:linear-gradient(135deg,#e1e3e5,#aeb3b9);color:#101215;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;transition:transform .2s,filter .2s}.button:hover{transform:translateY(-2px);filter:brightness(1.08)}.button.secondary{background:transparent;color:#e2e4e7;border-color:#777d84}
+.offers{width:min(1040px,90vw);margin:-35px auto 90px;position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:18px}.offer{position:relative;overflow:hidden;background:linear-gradient(145deg,#1a1d21,#101215 72%);border:1px solid #ffffff30;padding:38px clamp(23px,4vw,48px);text-align:center;box-shadow:0 22px 60px #0008}.offer:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 0%,#ffffff12,transparent 55%)}.offer>*{position:relative}.offer.featured{border-color:#c5c9ce8c;background:linear-gradient(145deg,#25292e,#111316 75%)}.offer-label{font-size:9px;letter-spacing:.28em;color:#aeb3b9;text-transform:uppercase}.offer h2{font:400 clamp(28px,3.5vw,39px) "Playfair Display",Georgia,serif;margin:17px 0 10px}.price{font:400 38px "Playfair Display",Georgia,serif;color:#f2f3f4;margin:18px 0 5px}.price small{font:400 11px "DM Sans",Arial,sans-serif;color:#aeb3b9;letter-spacing:.08em}.offer p{font-size:12px;line-height:1.9;color:#aeb3b9;min-height:48px}.offer .button{width:100%;margin-top:14px}.offer-note{font-size:10px!important;min-height:0!important;margin:15px 0 0;color:#81868d!important}
+.section-intro{text-align:center;margin:0 auto 34px;padding:0 20px}.section-intro h2{font:400 clamp(34px,5vw,54px) "Playfair Display",Georgia,serif;margin:13px 0}.portfolio-section{width:min(1200px,90vw);margin:0 auto 85px;scroll-margin-top:25px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}.section-head .eyebrow{font-size:9px}.section-head h2{font:400 clamp(30px,4vw,48px) "Playfair Display",Georgia,serif;margin:9px 0 0}.section-head h2 span{color:#aeb3b9;font-style:italic}.count{font-size:10px;letter-spacing:.14em;color:#858b92}.feature-grid,.photo-grid,.video-grid{gap:14px}footer{display:flex;justify-content:space-between;gap:15px;padding:28px clamp(20px,6vw,88px);border-top:1px solid var(--line);font-size:9px;letter-spacing:.2em;color:#8f949a}.modal{z-index:20}
+@media(max-width:700px){.site-nav{align-items:flex-start;flex-direction:column;padding:17px 6vw}.site-nav nav{gap:15px}.site-nav nav a{font-size:9px}.hero{min-height:510px;padding:75px 20px 85px}.offers{grid-template-columns:1fr;margin-top:-28px;margin-bottom:70px}.offer{padding:32px 25px}.offer p{min-height:0}.portfolio-section{margin-bottom:65px}.section-head{align-items:flex-start;flex-direction:column;gap:8px}footer{flex-direction:column}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 </style>
 </head>
-
 <body>
-
-  <header class="site-nav">
-    <a class="brand" href="#top">
-      PRIVATE<span>.</span>
-    </a>
-
-    <nav>
-      <a href="#recent">Recently Added</a>
-      <a href="#photos">Photos</a>
-      <a href="#videos">Video</a>
-      <a href="./support.html">Messages</a>
-    </nav>
-  </header>
-
-
-  <main id="top">
-
-    <!-- ==============================
-         HERO
-         ============================== -->
-
-    <section class="birthday-hero" aria-labelledby="birthday-title">
-      <div class="birthday-portrait"><img id="birthdayHeroImage" src="./birthday/Glamorous%20Birthday%20Champagne%20Fantasy.png" alt="Birthday portrait in a sparkling champagne glass" fetchpriority="high" width="1024" height="1536"></div>
-      <div class="birthday-copy">
-        <p class="birthday-kicker">✧ NOVEMBER · MY BIRTHDAY MONTH ✧</p>
-        <h1 id="birthday-title"><span class="birthday-script">Birthday</span><span class="birthday-month">Month</span><span class="birthday-edition">— The Diamond Edition —</span></h1>
-        <div class="birthday-divider" aria-hidden="true">◇</div>
-        <p class="birthday-intro">A little luxury. A little mystery.<br>A whole month to celebrate.</p>
-        <div class="birthday-actions"><a class="birthday-button" href="#recent">Explore the Gallery ↓</a><a class="birthday-button birthday-secondary" href="#birthday-gift">Send a Birthday Gift ♡</a></div>
-      </div>
-    </section>
-    <section class="birthday-collection" aria-labelledby="birthday-collection-title">
-      <p class="birthday-kicker">A PRIVATE CELEBRATION</p>
-      <h2 id="birthday-collection-title">The Birthday Collection</h2>
-      <p class="birthday-caption">Pink satin · Silver diamonds · Cinematic nights</p>
-      <div class="birthday-cards">
-        <figure><img src="./birthday/Moody%20Birthday%20Queen%20Celebration.png" alt="Moody birthday queen portrait" loading="lazy" width="1024" height="1536"><figcaption>After Dark</figcaption></figure>
-        <figure><img src="./birthday/Glamorous%20Birthday%20Month%20Portrait.png" alt="Glamorous birthday month portrait" loading="lazy" width="1024" height="1536"><figcaption>Birthday Muse</figcaption></figure>
-        <figure><img src="./birthday/Glamorous%20Birthday%20Month%20Website%20Update.png" alt="Diamond edition birthday celebration" loading="lazy" width="1024" height="1536"><figcaption>The Diamond Edition</figcaption></figure>
-      </div>
-      <div id="birthday-gift" class="birthday-gift">
-        <p class="birthday-kicker">♡ A BIRTHDAY WISH ♡</p>
-        <h2>Spoil the Birthday Girl</h2>
-        <p>Want to make my birthday month a little more special?<br>A little birthday love goes a long way.</p>
-        <a class="birthday-button" href="https://buy.stripe.com/5kQ8wP1u58Wk6lE6FY7kc0r" target="_blank" rel="noopener noreferrer">🎁 Send a Birthday Gift ↗</a>
-        <small>Gifts are optional and do not purchase gallery access.</small>
-      </div>
-    </section>
-
-    <!-- ==============================
-         RECENTLY ADDED
-         ============================== -->
-
-
-<section id="birthday-vip" class="birthday-vip" aria-labelledby="birthday-vip-title"><p class="birthday-kicker">LIMITED NOVEMBER BIRTHDAY OFFER</p><h2 id="birthday-vip-title">The Diamond VIP Bundle</h2><p>Private Gallery access + 30 days of Daily Feed access</p><div class="vip-price">$35 one-time</div><p>Normally $50.99 separately · Save $15.99</p><a class="birthday-button" href="https://buy.stripe.com/9B6eVddcNegE39sggy7kc0s" target="_blank" rel="noopener noreferrer">Unlock Birthday VIP ↗</a><p class="vip-note">Use the same email at checkout and when creating your Daily Feed account. Verify your email before signing in. Daily Feed access lasts 30 days from purchase and does not automatically renew.</p><p class="vip-note">Already purchased? <a href="./vip-welcome.html">VIP access instructions</a> · <a href="./daily.html">Daily Feed sign in</a></p></section>
-    <section
-      id="recent"
-      class="portfolio-section recent-section"
-    >
-
-      <div class="section-head">
-
-        <div>
-
-          <p class="eyebrow">
-            FRESH CONTENT
-          </p>
-
-          <h2>
-            RECENTLY <span>ADDED</span>
-          </h2>
-
-        </div>
-
-        <div
-          id="recentCount"
-          class="count"
-        ></div>
-
-      </div>
-
-      <div
-        id="recentGrid"
-        class="feature-grid"
-      ></div>
-
-    </section>
-
-
-    <!-- ==============================
-         PHOTOS
-         ============================== -->
-
-    <section
-      id="photos"
-      class="portfolio-section"
-    >
-
-      <div class="section-head">
-
-        <div>
-
-          <p class="eyebrow">
-            SELECTED WORK
-          </p>
-
-          <h2>
-            PHOTO <span>GALLERY</span>
-          </h2>
-
-        </div>
-
-        <div
-          id="photoCount"
-          class="count"
-        ></div>
-
-      </div>
-
-      <div
-        id="photoGrid"
-        class="photo-grid"
-      ></div>
-
-    </section>
-
-
-    <!-- ==============================
-         VIDEOS
-         ============================== -->
-
-    <section
-      id="videos"
-      class="portfolio-section"
-    >
-
-      <div class="section-head">
-
-        <div>
-
-          <p class="eyebrow">
-            IN MOTION
-          </p>
-
-          <h2>
-            FEATURED <span>VIDEO</span>
-          </h2>
-
-        </div>
-
-        <div
-          id="videoCount"
-          class="count"
-        ></div>
-
-      </div>
-
-      <div
-        id="videoGrid"
-        class="video-grid"
-      ></div>
-
-    </section>
-
-  </main>
-
-
-  <!-- ==============================
-       FOOTER
-       ============================== -->
-
-  <footer>
-
-    <span>
-      PRIVATE GALLERY
-    </span>
-
-    <span>
-      PHOTO • VIDEO
-    </span>
-
-  </footer>
-
-
-  <!-- ==============================
-       PHOTO / VIDEO MODAL
-       ============================== -->
-
-  <div
-    id="modal"
-    class="modal"
-    aria-hidden="true"
-  >
-
-    <div class="modal-inner">
-
-      <div class="modal-bar">
-
-        <div
-          id="modalTitle"
-          class="modal-title"
-        >
-          Preview
-        </div>
-
-        <button
-          id="closeBtn"
-          class="close"
-          type="button"
-        >
-          CLOSE ×
-        </button>
-
-      </div>
-
-      <div
-        id="modalContent"
-        class="modal-content"
-      ></div>
-
-    </div>
-
-  </div>
-
-
-  <noscript>
-
-    <div class="js-warning">
-      This gallery requires JavaScript to display the media.
-    </div>
-
-  </noscript>
-
-</body>
-</html>
+<header class="site-nav"><a class="brand" href="#top">PRIVATE<span>.</span></a><nav aria-label="Main navigation"><a href="#access">Access</a><a href="#recent">Recently Added</a><a href="#photos">Photos</a><a href="#videos">Video</a><a href="./daily.html">Daily Feed</a><a href="./support.html">Messages</a></nav></header>
+<main id="top">
+<section class="hero" aria-labelledby="hero-title"><div class="hero-inner"><p class="eyebrow">PRIVATE COLLECTION · EXCLUSIVE ACCESS</p><h1 id="hero-title">PRIVATE <span>GALLERY</span></h1><div class="hero-rule" aria-hidden="true"></div><p class="hero-copy">A private collection of photographs and videos. Choose the access that suits you and step inside.</p><div class="hero-links"><a class="button" href="#access">Choose Your Access</a><a class="button secondary" href="#recent">Explore the Gallery</a></div></div></section>
+<section id="access" class="offers" aria-label="Gallery access options">
+<article class="offer"><div class="offer-label">Fresh content · Monthly</div><h2>Gallery Feed</h2><div class="price">$15.99 <small>/ month</small></div><p>Ongoing access to the Daily Feed, with new photos and videos added.</p><a class="button secondary" href="https://buy.stripe.com/9B6fZhgoZfkI9xQ4xQ7kc0m" target="_blank" rel="noopener noreferrer">Subscribe to Gallery Feed ↗</a><p class="offer-note">Recurring monthly subscription.</p></article>
+<article class="offer featured"><div class="offer-label">One payment · Permanent access</div><h2>Full Access</h2><div class="price">$35 <small>/ one time</small></div><p>Permanent access to the full photo and video gallery. Pay once, keep access.</p><a class="button" href="https://buy.stripe.com/eVq7sL6Op0pO39se8q7kc0q" target="_blank" rel="noopener noreferrer">Get Full Access ↗</a><p class="offer-note">One-time payment · No monthly renewal.</p></article>
+</section>
+<div class="section-intro"><p class="eyebrow">INSIDE THE COLLECTION</p><h2>Take a Closer Look</h2></div>
+<section id="recent" class="portfolio-section recent-section"><div class="section-head"><div><p class="eyebrow">FRESH CONTENT</p><h2>RECENTLY <span>ADDED</span></h2></div><div id="recentCount" class="count"></div></div><div id="recentGrid" class="feature-grid"></div></section>
+<section id="photos" class="portfolio-section"><div class="section-head"><div><p class="eyebrow">THE COLLECTION</p><h2>PHOTO <span>GALLERY</span></h2></div><div id="photoCount" class="count"></div></div><div id="photoGrid" class="photo-grid"></div></section>
+<section id="videos" class="portfolio-section"><div class="section-head"><div><p class="eyebrow">IN MOTION</p><h2>VIDEO <span>GALLERY</span></h2></div><div id="videoCount" class="count"></div></div><div id="videoGrid" class="video-grid"></div></section>
+</main>
+<footer><span>PRIVATE GALLERY</span><span>PHOTO · VIDEO · PRIVATE ACCESS</span><a href="./support.html">CUSTOMER MESSAGES</a></footer>
+<div id="modal" class="modal" aria-hidden="true"><div class="modal-inner"><div class="modal-bar"><div id="modalTitle" class="modal-title">Preview</div><button id="closeBtn" class="close" type="button">CLOSE ×</button></div><div id="modalContent" class="modal-content"></div></div></div>
+<noscript><div class="js-warning">This gallery requires JavaScript to display the media.</div></noscript>
+</body></html>
