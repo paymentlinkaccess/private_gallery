@@ -15,7 +15,7 @@
 <style>
 :root{color-scheme:dark;--copper:#d99a7e;--copper-light:#f0c0a8;--ink:#080605;--line:#d99a7e80}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#080605;color:#f8e8df;font-family:"DM Sans",Arial,sans-serif}a{color:inherit;text-decoration:none}
-.site-nav{position:absolute;z-index:5;top:0;left:0;width:100%;display:flex;align-items:center;justify-content:center;gap:clamp(14px,3vw,38px);padding:20px 3vw 15px;border-bottom:1px solid #d99a7e99;background:linear-gradient(#080605d9,#08060555);font-size:11px;letter-spacing:.08em;text-transform:uppercase}.brand{font:italic 48px "Great Vibes",cursive;color:var(--copper-light);margin-right:12px}.site-nav nav{display:flex;align-items:center;justify-content:center;gap:clamp(13px,2.6vw,32px);flex-wrap:wrap}.site-nav nav a{white-space:nowrap;color:#f5e8e1}.site-nav nav a:hover{color:var(--copper-light)}
+.site-nav{position:absolute;z-index:5;top:0;left:0;width:100%;display:flex;align-items:center;justify-content:center;padding:20px 3vw 15px;border-bottom:1px solid #d99a7e99;background:linear-gradient(#080605d9,#08060555);font-size:11px;letter-spacing:.08em;text-transform:uppercase}.brand{font:italic 48px "Great Vibes",cursive;color:var(--copper-light);margin-right:12px}.site-nav nav{display:flex;align-items:center;justify-content:center;gap:clamp(13px,2.6vw,32px);flex-wrap:wrap;margin:0 auto}.site-nav nav a{white-space:nowrap;color:#f5e8e1}.site-nav nav a:hover{color:var(--copper-light)}
 .hero{position:relative;min-height:610px;display:flex;align-items:center;overflow:hidden;padding:105px clamp(22px,6vw,90px) 48px;background:#080605}.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%;opacity:.88}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080605f2 0%,#080605d9 34%,#08060535 68%,#08060510 100%),linear-gradient(0deg,#080605 0%,transparent 22%,#08060550 100%)}.hero-inner{position:relative;z-index:2;width:min(570px,58vw)}.script{font:clamp(46px,7vw,86px)/.95 "Great Vibes",cursive;color:var(--copper-light);text-shadow:0 2px 16px #000}.hero h1{font:400 clamp(48px,7vw,88px)/.9 "Playfair Display",Georgia,serif;margin:0 0 18px;color:#f7d4c2;text-shadow:0 2px 18px #000}.hero .eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;margin:22px 0 8px}.hero-copy{font:clamp(20px,2.4vw,29px) "Great Vibes",cursive;color:#f5d5c6;margin:0 0 26px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 26px;border:1px solid #f1b99e;border-radius:5px;background:linear-gradient(110deg,#9b5039,#efb59a 45%,#9e523c);color:#160b07;font:700 16px Georgia,serif;box-shadow:0 0 15px #d58a6c55;text-transform:uppercase}.button:hover{filter:brightness(1.12);transform:translateY(-1px)}
 .offers{position:relative;z-index:2;width:min(1120px,94vw);margin:-5px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#080605ed;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.offer{position:relative;text-align:center;padding:24px clamp(12px,2.2vw,30px) 25px}.offer+ .offer{border-left:1px solid var(--line)}.offer-mark{width:76px;height:76px;margin:0 auto 10px;border:2px solid var(--copper);border-radius:50%;display:grid;place-items:center;color:var(--copper-light);font-size:34px;box-shadow:0 0 14px #d99a7e45,inset 0 0 12px #d99a7e25}.offer h2{font:400 25px "Playfair Display",Georgia,serif;margin:4px 0 0;color:#f4d1bf}.offer-script{font:42px/.95 "Great Vibes",cursive;color:var(--copper-light);min-height:45px}.diamond{color:var(--copper-light);font-size:22px;border-bottom:1px solid var(--line);padding:0 18px 6px;margin:0 auto 4px;width:75%}.price{font:40px "Playfair Display",Georgia,serif;color:#f4c5ae;margin:5px 0}.price small{font:10px "DM Sans",sans-serif;color:#ead9d1}.offer p{font-size:10px;letter-spacing:.14em;line-height:1.65;color:#e4d4cc;min-height:30px;margin:0 0 12px}.offer .button{width:100%;max-width:240px;font-size:14px;min-height:40px;padding:8px 12px}
 .quick-links{width:min(1120px,94vw);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line);padding:18px 0 16px}.quick-links a{display:flex;align-items:center;justify-content:center;gap:13px;padding:0 12px}.quick-links a+a{border-left:1px solid var(--line)}.quick-icon{font-size:34px;color:var(--copper-light)}.quick-links strong{display:block;font:20px "Playfair Display",Georgia,serif;color:#f1c9b7}.quick-links small{display:block;font-size:10px;color:#d9c9c1;margin-top:3px}
@@ -27,9 +27,9 @@
 </head>
 <body>
 <header class="site-nav">
-<a class="brand" href="#top" aria-label="The Private Gallery home">A.</a>
+
 <nav aria-label="Main navigation">
-<a href="#top">⌂ &nbsp;Home</a><a href="#access">▱ &nbsp;Gallery</a><a href="./support.html">☏ &nbsp;Chat</a><a href="./support.html">☆ &nbsp;Custom Requests</a><a href="./support.html">♧ &nbsp;Support</a>
+<a href="#top">⌂ &nbsp;Home</a><a href="#access">▱ &nbsp;Gallery</a>
 </nav>
 </header>
 <main id="top">
@@ -48,9 +48,9 @@
 <article class="offer"><div class="offer-mark">♛</div><h2>DIAMOND</h2><div class="offer-script">VIP Bundle</div><div class="diamond">◇</div><div class="price">$35</div><p>PRIVATE GALLERY ACCESS +<br>30 DAYS OF DAILY FEED</p><a class="button" href="./support.html">Ask About Bundle &nbsp; ›</a></article>
 </section>
 <section class="quick-links" aria-label="Contact options">
-<a href="./support.html"><span class="quick-icon">☏</span><span><strong>CHAT</strong><small>Direct, discreet, and personal.</small></span></a>
-<a href="./support.html"><span class="quick-icon">◎</span><span><strong>CUSTOM REQUESTS</strong><small>Have something special in mind?</small></span></a>
-<a href="./support.html"><span class="quick-icon">♧</span><span><strong>SUPPORT</strong><small>Questions, access issues, or help.</small></span></a>
+<a href="./support.html?category=chat"><span class="quick-icon">☏</span><span><strong>CHAT</strong><small>Direct, discreet, and personal.</small></span></a>
+<a href="./support.html?category=custom_request"><span class="quick-icon">◎</span><span><strong>CUSTOM REQUESTS</strong><small>Have something special in mind?</small></span></a>
+<a href="./support.html?category=support"><span class="quick-icon">♧</span><span><strong>SUPPORT</strong><small>Questions, access issues, or help.</small></span></a>
 </section>
 </main>
 <footer class="footer"><div class="diamond">◇</div><p>PRIVATE &nbsp; • &nbsp; EXCLUSIVE &nbsp; • &nbsp; 18+</p></footer>
